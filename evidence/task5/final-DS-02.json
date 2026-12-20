@@ -1,0 +1,135 @@
+[
+  {
+    "web": 303,
+    "tls": "private CA + IP",
+    "utc": "2026-12-20T17:46:47.4139890Z"
+  },
+  {
+    "roles": [
+      "lab_reader"
+    ],
+    "identity": "lab_reader"
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "license_list": "HTTP 403 /services/licenser/licenses"
+  },
+  {
+    "server_settings": "HTTP 403 /services/server/settings"
+  },
+  {
+    "name": "quality",
+    "set": "DS-02",
+    "earliest": 1690919728,
+    "latest": 1690919733,
+    "utc": "2026-12-20T17:46:47.4787266Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788807.147",
+    "search_seconds": 0.067,
+    "example": {
+      "index": "lab_auth",
+      "sourcetype": "lab:azure:normalized",
+      "count": "3",
+      "unique_ids": "3",
+      "first": "1690919729.169000",
+      "last": "1690919731.776000",
+      "time_errors": "0",
+      "n_users": "3",
+      "n_ip": "3",
+      "n_device": "0",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "0",
+      "n_ids": "0",
+      "n_app": "0",
+      "n_tenant": "3",
+      "n_host": "0"
+    },
+    "stats": [
+      {
+        "index": "lab_auth",
+        "sourcetype": "lab:azure:normalized",
+        "count": "3",
+        "unique_ids": "3",
+        "first": "1690919729.169000",
+        "last": "1690919731.776000",
+        "time_errors": "0",
+        "n_users": "3",
+        "n_ip": "3",
+        "n_device": "0",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "3",
+        "n_host": "0"
+      }
+    ],
+    "elapsed_ms": 325
+  },
+  {
+    "name": "DET-01",
+    "set": "DS-02",
+    "earliest": 1690919728,
+    "latest": 1690919733,
+    "utc": "2026-12-20T17:46:47.8061491Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788807.148",
+    "search_seconds": 0.068,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 348
+  },
+  {
+    "name": "DET-02",
+    "set": "DS-02",
+    "earliest": 1690919728,
+    "latest": 1690919733,
+    "utc": "2026-12-20T17:46:48.1564123Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788808.149",
+    "search_seconds": 0.062,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 347
+  },
+  {
+    "name": "DET-03",
+    "set": "DS-02",
+    "earliest": 1690919728,
+    "latest": 1690919733,
+    "utc": "2026-12-20T17:46:48.5059686Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788808.150",
+    "search_seconds": 0.092,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 348
+  },
+  {
+    "name": "DET-04",
+    "set": "DS-02",
+    "earliest": 1690919728,
+    "latest": 1690919733,
+    "utc": "2026-12-20T17:46:48.8558111Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788808.152",
+    "search_seconds": 0.065,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 326
+  }
+]

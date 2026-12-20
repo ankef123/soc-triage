@@ -1,0 +1,2 @@
+replay lab_auth_model before (0, 0)
+replay lab_auth_model after (19, 19) seconds 27.55 bytes 10089

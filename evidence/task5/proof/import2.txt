@@ -1,0 +1,20 @@
+Sun Dec 20 05:43:19 PM UTC 2026
+DS-01 lab_auth before (0, 0)
+DS-01 lab_auth after (30, 30) seconds 2.323 bytes 19212
+DS-02 lab_auth before (0, 0)
+DS-02 lab_auth after (3, 3) seconds 2.311 bytes 1574
+DS-07 lab_auth before (0, 0)
+DS-07 lab_auth after (15, 15) seconds 2.309 bytes 9248
+DS-11 lab_endpoint before (0, 0)
+DS-11 lab_endpoint after (23, 23) seconds 2.31 bytes 10562
+DS-11b lab_endpoint before (0, 0)
+DS-11b lab_endpoint after (2, 2) seconds 25.18 bytes 1268
+dev lab_auth_model before (0, 0)
+dev lab_auth_model after (170, 170) seconds 2.329 bytes 69287
+dev lab_endpoint_model before (0, 0)
+dev lab_endpoint_model after (21, 21) seconds 2.31 bytes 9250
+pilot lab_auth_model before (0, 0)
+pilot lab_auth_model after (54, 54) seconds 2.309 bytes 22317
+pilot lab_endpoint_model before (0, 0)
+pilot lab_endpoint_model after (10, 10) seconds 2.31 bytes 4319
+Sun Dec 20 05:44:06 PM UTC 2026

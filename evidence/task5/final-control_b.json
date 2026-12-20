@@ -1,0 +1,661 @@
+[
+  {
+    "utc": "2026-12-20T17:48:11.3459074Z",
+    "web": 303,
+    "tls": "private CA + IP"
+  },
+  {
+    "roles": [
+      "lab_reader"
+    ],
+    "identity": "lab_reader"
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "license_list": "HTTP 403 /services/licenser/licenses"
+  },
+  {
+    "server_settings": "HTTP 403 /services/server/settings"
+  },
+  {
+    "name": "quality",
+    "set": "control_b",
+    "earliest": 1784992800,
+    "latest": 1788240000,
+    "utc": "2026-12-20T17:48:11.4342598Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788891.190",
+    "search_seconds": 0.067,
+    "example": {
+      "index": "lab_auth_model",
+      "sourcetype": "lab:model:auth",
+      "count": "557",
+      "unique_ids": "557",
+      "first": "1785000169",
+      "last": "1788209876",
+      "time_errors": "0",
+      "n_users": "557",
+      "n_ip": "521",
+      "n_device": "334",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "510",
+      "n_ids": "546",
+      "n_app": "507",
+      "n_tenant": "510",
+      "n_host": "10"
+    },
+    "stats": [
+      {
+        "index": "lab_auth_model",
+        "sourcetype": "lab:model:auth",
+        "count": "557",
+        "unique_ids": "557",
+        "first": "1785000169",
+        "last": "1788209876",
+        "time_errors": "0",
+        "n_users": "557",
+        "n_ip": "521",
+        "n_device": "334",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "510",
+        "n_ids": "546",
+        "n_app": "507",
+        "n_tenant": "510",
+        "n_host": "10"
+      },
+      {
+        "index": "lab_endpoint_model",
+        "sourcetype": "lab:model:endpoint",
+        "count": "92",
+        "unique_ids": "92",
+        "first": "1785073125",
+        "last": "1788098535",
+        "time_errors": "0",
+        "n_users": "15",
+        "n_ip": "0",
+        "n_device": "0",
+        "n_file": "77",
+        "n_process": "30",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "92"
+      }
+    ],
+    "elapsed_ms": 337
+  },
+  {
+    "name": "DET-01",
+    "set": "control_b",
+    "earliest": 1784992800,
+    "latest": 1788240000,
+    "utc": "2026-12-20T17:48:11.7743199Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 28,
+    "sid": "1797788891.191",
+    "search_seconds": 0.068,
+    "keys": [
+      {
+        "key": "43B9F7625BAA993C6BAC4F14D74B8A2CB7F89EB20A347E1FDBB240E900B0248B",
+        "namespace": "d712a8902341e404",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "333E2C26E806CA6B301D821675D4965ACB0068FED8A4FF785A4C8FAFD142F939",
+        "namespace": "5535ccd29cc9ecd2",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "FF40730D7598E47177102EA7B175F1099237A24DC8E5E1BF2BFD22133B5D0F1C",
+        "namespace": "8330ca4209676f7c",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "8CC358C00CD1188FD68DA39EEA303BCFB41F65AA5B925F2D91D7715102485BF8",
+        "namespace": "6c75b92d1591997e",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "F135788966DF7FAF1A83E32603EEBC6EE1AE1ECE2B25C423A3531552A27159D2",
+        "namespace": "c16b9f4bddfc3b4d",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "715E6EB4D9139E718EFE5C6C2AD94559F791F1CFE1321B0D6377A3C9628DAD86",
+        "namespace": "6241bdacbcb2c079",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "925B96BDED8E98E1377E39A45A2447F9DEDD5EC74CE53C51E5FE97FCFE4EF8B3",
+        "namespace": "bc9dd183b17d1b73",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "C89238197FD2D4EF793FEE01176F574B1C4408F9AA0825A3E3DA3619E05DCD65",
+        "namespace": "724010bc54794ad2",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "2ECFBDAC0436A6CD938FBE98E553E37F4AE7D886AAF766CBF1E4D982B306BCBE",
+        "namespace": "35a4087b54b77cb4",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "89033764497BB905F029BCCDB716B0DCE22C157649D1455B80B291B00D7D8780",
+        "namespace": "f69f4ef01eb44751",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "058F2F3FB5BF55DC556E0154B3F09E6584C930BCFEC609330FCA7ADA46DAC8BF",
+        "namespace": "bd8ec5165c292008",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "19F48E3FF6F944A6EAC1CA1B447DB46C22B844CB07D36235A918C0C788A86297",
+        "namespace": "f67cd15a2514a9d7",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "87E56348EE38C0A60F99B312F8AC78BEAD685C908488B49E991FD8B3143B9A73",
+        "namespace": "9ed062f3fd10ea28",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "2B3FD1F799B03DCB10884B0B9714E004D0DD0391BB9DB44CD28BBF26FF2F0F1F",
+        "namespace": "5b846c45ec52a002",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "1A7352E84BDCFC5104600B8F424E3D82266E2945A71441AC7F66D9858A991460",
+        "namespace": "994fd0a0658fb454",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "C17F9FF8E9A4B7762C7A48C81268646689180D146F4BBC7C5189D1BA291ABAE9",
+        "namespace": "e94de017b4fb5051",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "EEDAC15F3EE7865C04470468C54F337EEF252016D774930C55EE465AE0A409B3",
+        "namespace": "bbd49dffe73b14fd",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "3B788DA59304675703B60547B83EFFAE7E036D3F868DA437B8A48A63270CDE27",
+        "namespace": "ec8fe4116255556e",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "675307E00E02155B546356F4B4A7828850D38DAB5EC2A470F4FECB8B818939DB",
+        "namespace": "3e5a07a65838dc3a",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "E63E916C57356E43CD86DCA44995F7F3D245343B1BDFFE9882B8933DBE106AB7",
+        "namespace": "45192d0e4c931add",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "78746CDB62653C8A1CEF62591ACEF227FAAA94F1B6D0D1D2228AC7CF45607B82",
+        "namespace": "3ca44a9ca585730d",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "AECFF07545784FEC900CB81B7C1592AA88E81BC2F8C56FEBEAA636F802EBEBA3",
+        "namespace": "f5b4af5c5da661cc",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "1797AA5223124A1117B38D5BDEE11AECD3335B0C095EAAC9229363C6138E39E9",
+        "namespace": "bcfb49255a512d13",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "3BB217D12DCB83862EBE1B66E03829BA4731FE2AC3F4F2EC17C6B153AF638483",
+        "namespace": "d5c6a9a6c44d23a2",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "D82FAB3B7404C61495E42E8C40626EDD3793E7C8DC10549D54C40588A6E37C0C",
+        "namespace": "602620c3ea56fbad",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "6B35D2DFB2BE268E0DC27ED39FBFC135C17F6A626E8C39D08AE7F6F15B665797",
+        "namespace": "33a34a4d65ebba86",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "1AEA7712CF79AF07C88E9AD98139CA427AB1064DADDBF30DC99F289248650A3A",
+        "namespace": "4ecf7b429f2b287e",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "E9C58C06EE0878DBDE74158090099CF258D01F49D6C8585D9DD3E73078EC7FED",
+        "namespace": "adf6a7f83337c9a1",
+        "rule_id": "DET-01"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-01",
+      "rule_version": "1.0.2",
+      "dataset_id": "control_b",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "failure_count": "14",
+      "start": "1786299368",
+      "end": "1786299745"
+    },
+    "elapsed_ms": 366
+  },
+  {
+    "name": "DET-02",
+    "set": "control_b",
+    "earliest": 1784992800,
+    "latest": 1788240000,
+    "utc": "2026-12-20T17:48:12.1430786Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788892.192",
+    "search_seconds": 0.074,
+    "keys": [
+      {
+        "key": "761683A9248F775809B268F6D64294646D827DFCEB4B71786A50B5326A61B199",
+        "namespace": "caf95f13e40e8c04",
+        "rule_id": "DET-02"
+      },
+      {
+        "key": "DA80EC2B9AA6388A474FD3B976B05886ACCD557514C15B79593D45EB43BCCC06",
+        "namespace": "c6b4f205cab556b6",
+        "rule_id": "DET-02"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-02",
+      "rule_version": "1.0.2",
+      "dataset_id": "control_b",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "distinct_users": "12",
+      "targets": "[redacted]",
+      "failure_count": "12",
+      "start": "1787923641",
+      "end": "1787923795"
+    },
+    "elapsed_ms": 326
+  },
+  {
+    "name": "DET-03",
+    "set": "control_b",
+    "earliest": 1784992800,
+    "latest": 1788240000,
+    "utc": "2026-12-20T17:48:12.4712649Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 30,
+    "sid": "1797788892.193",
+    "search_seconds": 0.077,
+    "keys": [
+      {
+        "key": "E8E1947ACA4ECD9F4F658739C2937939AF674C4BF62C2A7FF05F8CBA99A276D1",
+        "namespace": "c90c99a6b8e9870f",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "3093AC25A6A042AB5FA640E17827AB12728F201858E43DE1E21CF7178DC927D8",
+        "namespace": "80e5dd3dc13fcf67",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "0FAE236E4E3CAC98ED1038C5DF3E65EFB51DC5A68F5F03E613EF787E7E11DCC4",
+        "namespace": "6d1e4e9e164ffe38",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "D3361B3F506FE22A674E9D9203FE27E8CA23A55F61DDDF16061A1B46A28A8BC6",
+        "namespace": "92657db1cf7733cf",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "F126E0E52A677F67F004806F2E80D4ED04C62FC08990DA5C725BFB6D2A58E436",
+        "namespace": "74b4e988fb394d2d",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "F50B403CFADE845F7973FE95724968757E81F57485F8F8026BA149AB06EA082A",
+        "namespace": "3478ec7c2ec893de",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "61CC9D21E4C9D2174205DF1274C8F90FB6D5CA0B40F13955054DEC40837E7F9F",
+        "namespace": "03d26aa24afcdc06",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "CEF413842C0038687F92CE262C492517FD4C904C0FF30B3376A3A7B79295B660",
+        "namespace": "994fd0a0658fb454",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "26E5D8D50F30FD0BF5CB87F3A58F9D24594608B5AC313A8865ACDAECE908EECF",
+        "namespace": "a5e536f52a6bcb2f",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "CFF4B098ED06884A25225422DAA7B7CAA7588B5FF1422405AA512146A63B425D",
+        "namespace": "bc9dd183b17d1b73",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "589D0C76B822BABCC85578B98CCDF829D7C4147557B81EA5496C4A25206D2118",
+        "namespace": "b26664add9964af5",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "DE545A37A1CD32EBB12CD1E5FC83CCC81E9C98CAA761EFBC4E0EAE826FE15BEF",
+        "namespace": "168537bb3cf0f65b",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "AF9FDDA71A68EA2388AA8AC7EDAF8DAAF4F678F925FAF2B49D2CD3983AA20972",
+        "namespace": "e5e9583dc95d069b",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "DBCCEF26EBD29E39F87529AF9080C4F558682BA21270B6F37583D74DEE49BBDF",
+        "namespace": "d10febcaf7ff800b",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "C5A62D02B1C7390AC2F321A686CDC710CC17AFF6F7DE84B3B08829525468C780",
+        "namespace": "5535ccd29cc9ecd2",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "6C412B5BECD1D7EB41F4F508895A8412742EF5D92F96007837CD291ADE2DAB06",
+        "namespace": "ce5e9d32e1a9db7f",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "F34D6AE7DD21A1D9A36BA20BD20F71D73C161CD617F3C1232216B06B97AA67BE",
+        "namespace": "deca39efcfa9f3a4",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "2122465EFFB2D68F21DF5C357C20108D26F4D4D982F7F5C80BF4F10C91A1D7BD",
+        "namespace": "86ae87b83dcabfe3",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "373EDF9B7359E72ED542FB45E225B0EFA54B45424E003FD360A0BD527A746A04",
+        "namespace": "a265dbdf70f3db65",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "DDC669D435EFBF4C0CA10775C6DB73AC050B76CC448B9CA00752F64409D32656",
+        "namespace": "6d1d54bbca85b2f1",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "9D71DABDA523F234583FE0F427607FBD9A8ECF4D981C2F17E903BB87D491C424",
+        "namespace": "4ecf7b429f2b287e",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "AE3FDB34F6B9AE5EB4641CCA7C959834BAEEED8F259A71EC0BE8DC3CA4D77478",
+        "namespace": "8330ca4209676f7c",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "9360E9740875109A907FCE6B3205325901D55FFF54B326B5CCADDDBE1911CE5C",
+        "namespace": "87b0aa6222524445",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "3937C0088EB07B809FE4D37D855813D270E18B9FFFA73BB436369DA0E7DCEBDD",
+        "namespace": "53fd5cc175c19982",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "B061A5455F0410EE024C9027FC65A4B8924D2B663C9054D59E87F079DE9D4AC9",
+        "namespace": "3bf97588782bdcb6",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "44D423760F4F9377EEC9E1727AC75F64C33AA471B8B1F34C105138FE743E5D95",
+        "namespace": "3f59c85d49fbd9e5",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "4185DF70AEADFC01124FB7B8D980E636B1BE3FE1F47D5BD4B510BD0062DF40F7",
+        "namespace": "bee14f8f0cf8a5cc",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "53F3BE0CDAEDCA67D502D41A2AFAD22DD525DE8B64CE700F71EDCE75882B1F9B",
+        "namespace": "f67cd15a2514a9d7",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "CDB6A979BC98729647A1B2624153055AE5A8F54E61D70BDBAFE3E85B19D513CC",
+        "namespace": "bbd49dffe73b14fd",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "E1854D4F3C19071205A077A989240DBDD94DB87FA5D53818C6B21DF0FF5DB184",
+        "namespace": "bfc8380fd2d0f40b",
+        "rule_id": "DET-03"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-03",
+      "rule_version": "1.0.2",
+      "dataset_id": "control_b",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "event_time": "2026-07-25T19:12:46Z",
+      "reason": "new_ip",
+      "device": "[redacted]",
+      "app": "[redacted]"
+    },
+    "elapsed_ms": 363
+  },
+  {
+    "name": "DET-04",
+    "set": "control_b",
+    "earliest": 1784992800,
+    "latest": 1788240000,
+    "utc": "2026-12-20T17:48:12.8364006Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 30,
+    "sid": "1797788892.194",
+    "search_seconds": 0.067,
+    "keys": [
+      {
+        "key": "47525D163AAE3AFCC12E3468282FF0C5B853CAF8A5C3173F62881CA7463D0D2B",
+        "namespace": "0b8becffeb318817",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "7B5A3D10C138A8FB7ACC5899C65AE8035A74B90A50A7BFE2F82717C5125F376E",
+        "namespace": "0f5a9192a553f9cf",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "41485FF78F015E3212728972BDEC0C6909D15A0FBA92C4B611AB9B50537036E9",
+        "namespace": "209b70f166c6c8ec",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "0A38E7821FCD59BE030FE4C4E59AE9EF144446F749B6EFDDE29EA23F74A81938",
+        "namespace": "259bce090fcc69ec",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "91208EC8B12BC58B97A9DD73937A33B0996E81783C4340FB8DB501B9B94A0040",
+        "namespace": "276d0766d3f703b7",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "A1FD5119CFEDC3857E0CDA2A4BB0ED284D14CABA0A3AFD72475E59AB5E1F4C77",
+        "namespace": "2870e54f4e79ce29",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "498122A56FEA13C5735D1E71C244AC6C7F54F5CF23AD99844B9C9FACA90DB293",
+        "namespace": "3cf5290849d7b491",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "C4767EB86A0A6B19D5A4A0928F9282EE1C7D9A5012F8A086086023D594DCD7AD",
+        "namespace": "56766f537999fc59",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "C0C40C5ED346644410F58727F891D4562A2481A5FD03D941B0693D1BBB52DA78",
+        "namespace": "6eeaff1bf6e83037",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "F332107EDF339E41E2610F4CA16BA720F9CF392412C0926F74CF76E66FA286FB",
+        "namespace": "76931eca5f3ad1be",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "43A61D7D6E771D2FBD610678C1BD1188A9B39F15FBB80C629D9357606AC62EE0",
+        "namespace": "83ad715a4f5ba0e2",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "76C3F363DF0060CCB339770DDE63D2DACEE91780135006A8E27EB4C63513B558",
+        "namespace": "9341549ac6992936",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "DE9A7748DAB79E87BDE0C4EF2A3954451467149AB987D7F4E257F7D67076B0F2",
+        "namespace": "937ad82e62f274c7",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "0A9F7FEF2229F6359758820520DCC7FFDE4C4BCECA515C32587433FAE67A2554",
+        "namespace": "a237b13c4e0f0745",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "0ED17E0555FC37D6E10FB1E7345205549E1513BBDCDB9FA49F5A22D237C913E7",
+        "namespace": "a93b6bfa9ea937af",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "CAE07E0C85056DFCF74060ACEB34805991E38CE05E2511C842F1C9107092FF46",
+        "namespace": "ac1e608f3315e3a4",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "0157F14C3EE20458209EEF55A29BE7EB0E59EB31D3877F5BE3959555FF26799A",
+        "namespace": "b3a4044d9e30c2f4",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "847C62EB555A888F415DD7944A70B250897433E46DB46CB42BBF7032B6DDDFDC",
+        "namespace": "c22f63328901eef2",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "540C3054F4856341D8C0DBAC06021AFBB0CCDDB53E162DF5F4067940A61D51B6",
+        "namespace": "c6e632d0eb181bff",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "3ADDFC882216267EEF42EDF0E6EDE522E7722114CB0E0D24598C0D0BBF78F77A",
+        "namespace": "c7ee3bafe61ecd59",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "DEAB701AE949938D347D56A23738C695DEB6443509B7F9F0478C7DA9FB7114F2",
+        "namespace": "cc7a905ee8ba10e3",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "DC075AD7746790FE958A52FE21FE0909CC779C15394F7F78A04863848E4D628F",
+        "namespace": "d49f40971c2b970a",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "5B90419EFFD4942A1197AABEBE9E41797DE179DF1D192E0B699E22676F6769CE",
+        "namespace": "e03871f47f6dfaed",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "4A74F76F6B1BED46A0A2FF80F9544CFF8BCE219630BD84B6906D2538B9D33E5F",
+        "namespace": "e061a74b608c9fe0",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "E0D4384DA9056CCE0BEC20F5EC9E8735F8451BC88B534B10743822FB4FEC7401",
+        "namespace": "e91e135e138f71a7",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "D0D9972DB8BA9E181794AF08E5D5B8EB28494B137ABAF1B9D5942FA12D06BB44",
+        "namespace": "e9ea8f59080df25d",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "3B58CB488870B2F9D57D417444A30E761352971A1F536070BC14FA2C6CBD8A5D",
+        "namespace": "f1a25b183980ed7b",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "2881AA4278970E2BFE9324EA5B8E5A71B2667036A8893DD5E6E636DCC27AD022",
+        "namespace": "f9cc0b6198fd1c5e",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "DF39D6F26F9B5E279F315870D893B609F024B85FA5727756642DCF6ACCB2F9B8",
+        "namespace": "fb0ffca89fc2881b",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "09372B7F69E6FEE2D683C0102F072A7F7A3DDBC733A0E2D98E531114ACA6AED4",
+        "namespace": "fbef23992b453f48",
+        "rule_id": "DET-04"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-04",
+      "rule_version": "1.0.2",
+      "dataset_id": "control_b",
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "detection_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "hash_type": "[redacted]",
+      "file_path": "[redacted]",
+      "action": "allow",
+      "status": "completed",
+      "event_time": "2026-08-09T08:49:22Z"
+    },
+    "elapsed_ms": 365
+  }
+]

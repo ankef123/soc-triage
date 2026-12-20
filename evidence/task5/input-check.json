@@ -1,0 +1,40 @@
+{
+  "dev": {
+    "events": 191,
+    "namespaces": 28,
+    "lookups": {
+      "approved_activity": 5,
+      "assets": 28,
+      "source_coverage": 28,
+      "ti_snapshot": 8,
+      "trusted_networks": 1,
+      "users": 35
+    },
+    "eligible_input_groups": {
+      "DET-01": 8,
+      "DET-03": 10,
+      "DET-02": 1,
+      "DET-04": 7
+    },
+    "condition_gaps": null
+  },
+  "pilot": {
+    "events": 64,
+    "namespaces": 9,
+    "lookups": {
+      "approved_activity": 3,
+      "assets": 9,
+      "source_coverage": 9,
+      "ti_snapshot": 4,
+      "trusted_networks": 1,
+      "users": 19
+    },
+    "eligible_input_groups": {
+      "DET-02": 1,
+      "DET-01": 2,
+      "DET-03": 2,
+      "DET-04": 3
+    },
+    "condition_gaps": null
+  }
+}

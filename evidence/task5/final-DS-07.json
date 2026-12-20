@@ -1,0 +1,154 @@
+[
+  {
+    "web": 303,
+    "tls": "private CA + IP",
+    "utc": "2026-12-20T17:46:49.2048429Z"
+  },
+  {
+    "roles": [
+      "lab_reader"
+    ],
+    "identity": "lab_reader"
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "license_list": "HTTP 403 /services/licenser/licenses"
+  },
+  {
+    "server_settings": "HTTP 403 /services/server/settings"
+  },
+  {
+    "name": "quality",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:46:49.2575775Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788809.153",
+    "search_seconds": 0.066,
+    "example": {
+      "index": "lab_auth",
+      "sourcetype": "lab:azure:normalized",
+      "count": "15",
+      "unique_ids": "15",
+      "first": "1674602011.943021",
+      "last": "1674602119.228931",
+      "time_errors": "0",
+      "n_users": "15",
+      "n_ip": "15",
+      "n_device": "0",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "15",
+      "n_ids": "15",
+      "n_app": "15",
+      "n_tenant": "15",
+      "n_host": "0"
+    },
+    "stats": [
+      {
+        "index": "lab_auth",
+        "sourcetype": "lab:azure:normalized",
+        "count": "15",
+        "unique_ids": "15",
+        "first": "1674602011.943021",
+        "last": "1674602119.228931",
+        "time_errors": "0",
+        "n_users": "15",
+        "n_ip": "15",
+        "n_device": "0",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "15",
+        "n_ids": "15",
+        "n_app": "15",
+        "n_tenant": "15",
+        "n_host": "0"
+      }
+    ],
+    "elapsed_ms": 342
+  },
+  {
+    "name": "DET-01",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:46:49.6017693Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788809.154",
+    "search_seconds": 0.074,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 316
+  },
+  {
+    "name": "DET-02",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:46:49.9195206Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788809.155",
+    "search_seconds": 0.068,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 323
+  },
+  {
+    "name": "DET-03",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:46:50.2459726Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788810.156",
+    "search_seconds": 0.066,
+    "keys": [
+      {
+        "key": "B08957C9F35592CBE5B95A4ED166DFFFB342C05545FBEE59ECE56F2F03AC1680",
+        "namespace": "DS-07",
+        "rule_id": "DET-03"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-03",
+      "rule_version": "1.0.2",
+      "dataset_id": "DS-07",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "event_time": "2023-01-24T23:15:19.2289311Z",
+      "reason": "new_ip",
+      "app": "[redacted]"
+    },
+    "elapsed_ms": 330
+  },
+  {
+    "name": "DET-04",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:46:50.5780083Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788810.157",
+    "search_seconds": 0.065,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 336
+  }
+]

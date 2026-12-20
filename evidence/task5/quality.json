@@ -1,0 +1,124 @@
+{
+  "DS-01": {
+    "count": 30,
+    "first": "2023-01-23T21:29:03.8271930Z",
+    "last": "2023-01-23T21:29:14.1490728Z",
+    "distinct_ids": 30,
+    "sha256": "013ca125c75007a8aeac815b40b9246278c7fdf5ab31e0e79450e152d2517511",
+    "categories": {
+      "50126": 30
+    },
+    "present": {
+      "user_id": 30,
+      "tenant": 30,
+      "src_ip": 30,
+      "sign_in_id": 30,
+      "status": 30,
+      "app": 30,
+      "device": 0,
+      "region": 30,
+      "mfa_requirement": 30,
+      "host_id": 0,
+      "process_guid": 0,
+      "pid": 0
+    }
+  },
+  "DS-02": {
+    "count": 3,
+    "first": "2023-08-01T19:55:29.169Z",
+    "last": "2023-08-01T19:55:31.776Z",
+    "distinct_ids": 3,
+    "sha256": "ff8f0443770acf0053c854ef3594c0d13cc0ad92ce59a7758eeff955b8e3aa3e",
+    "categories": {
+      "risk": 3
+    },
+    "present": {
+      "user_id": 3,
+      "tenant": 3,
+      "src_ip": 3,
+      "sign_in_id": 0,
+      "status": 0,
+      "app": 0,
+      "device": 0,
+      "region": 0,
+      "mfa_requirement": 0,
+      "host_id": 0,
+      "process_guid": 0,
+      "pid": 0
+    }
+  },
+  "DS-11": {
+    "count": 23,
+    "first": "2025-01-10T19:33:06.2899097Z",
+    "last": "2025-01-10T19:38:40.9917168Z",
+    "distinct_ids": 23,
+    "sha256": "65c58a8c92ee1b2a41e40ce6c65b7f0d0cde7d1c26d0da6aa9cdc4a396220b36",
+    "categories": {
+      "network": 23
+    },
+    "present": {
+      "user_id": 0,
+      "tenant": 0,
+      "src_ip": 23,
+      "sign_in_id": 0,
+      "status": 0,
+      "app": 0,
+      "device": 0,
+      "region": 0,
+      "mfa_requirement": 0,
+      "host_id": 23,
+      "process_guid": 23,
+      "pid": 23
+    }
+  },
+  "DS-07": {
+    "count": 15,
+    "first": "2023-01-24T23:13:31.9430219Z",
+    "last": "2023-01-24T23:15:19.2289311Z",
+    "distinct_ids": 11,
+    "sha256": "f78d15fb48a188cde5e0406690b32ed95a5b591cc630fe69e4f6dbd1619a5568",
+    "categories": {
+      "0": 9,
+      "50140": 4,
+      "50074": 2
+    },
+    "present": {
+      "user_id": 15,
+      "tenant": 15,
+      "src_ip": 15,
+      "sign_in_id": 15,
+      "status": 15,
+      "app": 15,
+      "device": 0,
+      "region": 15,
+      "mfa_requirement": 15,
+      "host_id": 0,
+      "process_guid": 0,
+      "pid": 0
+    }
+  },
+  "DS-11b": {
+    "count": 2,
+    "first": "2023-12-14T15:19:30.409859300Z",
+    "last": "2023-12-14T15:20:03.200760300Z",
+    "distinct_ids": 2,
+    "sha256": "fe073640f62790c6f49336ccd0ecfff0d7269ea7ad0601636880372075718583",
+    "categories": {
+      "process": 2
+    },
+    "present": {
+      "user_id": 0,
+      "tenant": 0,
+      "src_ip": 0,
+      "sign_in_id": 0,
+      "status": 0,
+      "app": 0,
+      "device": 0,
+      "region": 0,
+      "mfa_requirement": 0,
+      "host_id": 2,
+      "process_guid": 2,
+      "pid": 2
+    }
+  }
+}

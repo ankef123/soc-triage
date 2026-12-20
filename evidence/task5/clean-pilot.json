@@ -1,0 +1,506 @@
+[
+  {
+    "web": 303,
+    "tls": "private CA + IP",
+    "utc": "2026-12-20T18:41:55.7138088Z"
+  },
+  {
+    "login_page": 200,
+    "body_bytes": 14018
+  },
+  {
+    "roles": [
+      "lab_reader"
+    ],
+    "identity": "lab_reader"
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "license_list": "HTTP 403 /services/licenser/licenses"
+  },
+  {
+    "server_settings": "HTTP 403 /services/server/settings"
+  },
+  {
+    "name": "quality",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:55.7636393Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797792115.76",
+    "search_seconds": 0.052000000000000005,
+    "example": {
+      "index": "lab_auth_model",
+      "sourcetype": "lab:model:auth",
+      "count": "54",
+      "unique_ids": "54",
+      "first": "1775000009",
+      "last": "1775254169",
+      "time_errors": "0",
+      "n_users": "54",
+      "n_ip": "52",
+      "n_device": "36",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "51",
+      "n_ids": "53",
+      "n_app": "51",
+      "n_tenant": "51",
+      "n_host": "1"
+    },
+    "stats": [
+      {
+        "index": "lab_auth_model",
+        "sourcetype": "lab:model:auth",
+        "count": "54",
+        "unique_ids": "54",
+        "first": "1775000009",
+        "last": "1775254169",
+        "time_errors": "0",
+        "n_users": "54",
+        "n_ip": "52",
+        "n_device": "36",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "51",
+        "n_ids": "53",
+        "n_app": "51",
+        "n_tenant": "51",
+        "n_host": "1"
+      },
+      {
+        "index": "lab_endpoint_model",
+        "sourcetype": "lab:model:endpoint",
+        "count": "10",
+        "unique_ids": "10",
+        "first": "1775151641",
+        "last": "1775288847",
+        "time_errors": "0",
+        "n_users": "2",
+        "n_ip": "0",
+        "n_device": "0",
+        "n_file": "8",
+        "n_process": "4",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "10"
+      }
+    ],
+    "elapsed_ms": 307
+  },
+  {
+    "name": "DET-01",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:56.0721598Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797792116.77",
+    "search_seconds": 0.058,
+    "keys": [
+      {
+        "key": "1D94840E726D332EE734751936ACF75C91FD65AFCFCCB40178C7450DBA0EC306",
+        "namespace": "a9fe7e3685145df1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "AF5EB8164A7081D31091645BA3221D5FFF9793E5303844FC988A8669E286CA48",
+        "namespace": "487245f2197c4ef2",
+        "rule_id": "DET-01"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-01",
+      "rule_version": "1.0.2",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "failure_count": "11",
+      "start": "1775076772",
+      "end": "1775076902"
+    },
+    "elapsed_ms": 315
+  },
+  {
+    "name": "DET-02",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:56.3891856Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797792116.78",
+    "search_seconds": 0.053,
+    "keys": [
+      {
+        "key": "E60C277EC37F64A91B3E3E34272831969964E2F65D2C3A0E641199C760D848A6",
+        "namespace": "6d20f979aa7c0d2a",
+        "rule_id": "DET-02"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-02",
+      "rule_version": "1.0.2",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "distinct_users": "11",
+      "targets": "[redacted]",
+      "failure_count": "11",
+      "start": "1775006378",
+      "end": "1775006498"
+    },
+    "elapsed_ms": 300
+  },
+  {
+    "name": "DET-03",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:56.6906864Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797792116.79",
+    "search_seconds": 0.057,
+    "keys": [
+      {
+        "key": "13AD3D46A795D9EF8033EC2F7A687638A617F26FFA139D8E1931BEE8CC2722F1",
+        "namespace": "52d0e5ea3097b7c3",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "CC72C4D0A0365E2A5991BEC1E8D1167BA4ACDAA449CE95B77F8A69BDD90666FA",
+        "namespace": "f9bedf6db3d01863",
+        "rule_id": "DET-03"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-03",
+      "rule_version": "1.0.2",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "event_time": "2026-04-03T13:43:56Z",
+      "reason": "new_ip",
+      "device": "[redacted]",
+      "app": "[redacted]"
+    },
+    "elapsed_ms": 308
+  },
+  {
+    "name": "DET-04",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:56.9999854Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 3,
+    "sid": "1797792117.80",
+    "search_seconds": 0.054,
+    "keys": [
+      {
+        "key": "57BAC1088039E910D2E3ABB04F6E68518E84F377FC5D97E3C12EBD7AAF6B3D0A",
+        "namespace": "0b0a06b5b85a19bc",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "928876747A4FFAEA2CB410E55428FBEE2C2D39432E77CF0DF58F68C26E25BD2A",
+        "namespace": "734a3303c210a816",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "F551854A89ECD693906EBB43F8664B7CF913F74B92E0409524967A10A71A3773",
+        "namespace": "776dc5ece23b74c9",
+        "rule_id": "DET-04"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-04",
+      "rule_version": "1.0.2",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "detection_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "hash_type": "[redacted]",
+      "file_path": "[redacted]",
+      "action": "allow",
+      "status": "completed",
+      "event_time": "2026-04-02T17:41:36Z"
+    },
+    "elapsed_ms": 310
+  },
+  {
+    "name": "history",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:57.3102636Z",
+    "status": "ok",
+    "pages": 17,
+    "rows": 51,
+    "sid": "1797792117.81",
+    "search_seconds": 0.051000000000000004,
+    "example": {
+      "namespace": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "status": "success",
+      "src_ip": "[redacted]",
+      "app": "[redacted]",
+      "device": "[redacted]",
+      "event_time": "2026-04-03T22:07:59Z"
+    },
+    "elapsed_ms": 481
+  },
+  {
+    "name": "profiles",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:57.7924429Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797792117.82",
+    "search_seconds": 0.051000000000000004,
+    "example": {
+      "count": "51",
+      "present": "51"
+    },
+    "elapsed_ms": 303
+  },
+  {
+    "name": "av_assets",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:58.0960533Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797792118.83",
+    "search_seconds": 0.053,
+    "example": {
+      "count": "3",
+      "present": "3"
+    },
+    "elapsed_ms": 308
+  },
+  {
+    "name": "endpoint",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:58.4051793Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797792118.84",
+    "search_seconds": 0.049,
+    "example": {
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "records": [
+        "av_detection",
+        "process"
+      ],
+      "process_guid": "[redacted]",
+      "detection_id": "[redacted]"
+    },
+    "elapsed_ms": 308
+  },
+  {
+    "name": "users",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:58.7134562Z",
+    "status": "ok",
+    "pages": 7,
+    "rows": 19,
+    "sid": "1797792118.85",
+    "search_seconds": 0.012,
+    "example": {
+      "dataset_id": "pilot",
+      "known_device": "[redacted]",
+      "namespace": "[redacted]",
+      "privileged": "[redacted]",
+      "role": "[redacted]",
+      "state": "[redacted]",
+      "user_id": "[redacted]"
+    },
+    "elapsed_ms": 371
+  },
+  {
+    "name": "assets",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:59.0854613Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 9,
+    "sid": "1797792119.86",
+    "search_seconds": 0.011,
+    "example": {
+      "criticality": "[redacted]",
+      "dataset_id": "pilot",
+      "device": "[redacted]",
+      "host_id": "[redacted]",
+      "namespace": "[redacted]",
+      "owner": "[redacted]",
+      "purpose": "[redacted]"
+    },
+    "elapsed_ms": 329
+  },
+  {
+    "name": "source_coverage",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:59.4153061Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 9,
+    "sid": "1797792119.87",
+    "search_seconds": 0.012,
+    "example": {
+      "audit": "[redacted]",
+      "cutoff": "[redacted]",
+      "dataset_id": "pilot",
+      "history": "[redacted]",
+      "namespace": "[redacted]",
+      "process_log": "[redacted]",
+      "success_log": "[redacted]",
+      "window_start": "[redacted]"
+    },
+    "elapsed_ms": 318
+  },
+  {
+    "name": "approved_activity",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:41:59.7342293Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 3,
+    "sid": "1797792119.88",
+    "search_seconds": 0.011,
+    "example": {
+      "activity": "[redacted]",
+      "dataset_id": "pilot",
+      "issuer": "[redacted]",
+      "namespace": "[redacted]",
+      "subject": "[redacted]",
+      "ticket": "[redacted]",
+      "valid_from": "[redacted]",
+      "valid_to": "[redacted]"
+    },
+    "elapsed_ms": 306
+  },
+  {
+    "name": "trusted_networks",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:42:00.0408070Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797792120.89",
+    "search_seconds": 0.012,
+    "example": {
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "network_type": "[redacted]",
+      "owner": "[redacted]",
+      "src_ip": "[redacted]"
+    },
+    "elapsed_ms": 294
+  },
+  {
+    "name": "ti_snapshot",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:42:00.3356708Z",
+    "status": "ok",
+    "pages": 2,
+    "rows": 4,
+    "sid": "1797792120.90",
+    "search_seconds": 0.014,
+    "example": {
+      "dataset_id": "pilot",
+      "indicator": "[redacted]",
+      "namespace": "[redacted]",
+      "observed_at": "[redacted]",
+      "provider": "[redacted]",
+      "response": "[redacted]"
+    },
+    "elapsed_ms": 319
+  },
+  {
+    "name": "empty",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:42:00.6549437Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797792120.91",
+    "search_seconds": 0.059000000000000004,
+    "elapsed_ms": 301
+  },
+  {
+    "name": "forbidden_index",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:42:00.9564695Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797792121.92",
+    "search_seconds": 0.045,
+    "elapsed_ms": 308
+  },
+  {
+    "name": "unavailable",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T18:42:01.2651120Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797792121.93",
+    "error": "job FAILED",
+    "elapsed_ms": 24
+  }
+]

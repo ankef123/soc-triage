@@ -1,0 +1,476 @@
+[
+  {
+    "utc": "2026-12-20T17:45:13.6135617Z",
+    "web": 303,
+    "tls": "private CA + IP"
+  },
+  {
+    "identity": "lab_reader",
+    "roles": [
+      "lab_reader"
+    ]
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "name": "quality",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:13.6987222Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788713.50",
+    "search_seconds": 0.076,
+    "example": {
+      "index": "lab_auth_model",
+      "sourcetype": "lab:model:auth",
+      "count": "170",
+      "unique_ids": "170",
+      "first": "1769995974",
+      "last": "1770974700",
+      "time_errors": "0",
+      "n_users": "170",
+      "n_ip": "158",
+      "n_device": "95",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "155",
+      "n_ids": "167",
+      "n_app": "154",
+      "n_tenant": "155",
+      "n_host": "2"
+    },
+    "stats": [
+      {
+        "index": "lab_auth_model",
+        "sourcetype": "lab:model:auth",
+        "count": "170",
+        "unique_ids": "170",
+        "first": "1769995974",
+        "last": "1770974700",
+        "time_errors": "0",
+        "n_users": "170",
+        "n_ip": "158",
+        "n_device": "95",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "155",
+        "n_ids": "167",
+        "n_app": "154",
+        "n_tenant": "155",
+        "n_host": "2"
+      },
+      {
+        "index": "lab_endpoint_model",
+        "sourcetype": "lab:model:endpoint",
+        "count": "21",
+        "unique_ids": "21",
+        "first": "1770041231",
+        "last": "1770797805",
+        "time_errors": "0",
+        "n_users": "4",
+        "n_ip": "0",
+        "n_device": "0",
+        "n_file": "18",
+        "n_process": "7",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "21"
+      }
+    ],
+    "elapsed_ms": 409
+  },
+  {
+    "name": "DET-01",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:14.1439257Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 8,
+    "sid": "1797788714.51",
+    "search_seconds": 0.068,
+    "keys": [
+      {
+        "key": "76E0FDD226CE3A19F1638558F66C3C6FDB9A11D21E323E17B630B8BC973AE90D",
+        "namespace": "397af547b3a777e1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "C1AE732C88C46F09BD912D1612E825E279DC9F652505DE679FDA2B270930FC39",
+        "namespace": "3688c39b24ca75ac",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "E2914D58604ADA680E794F12724A0C3147B3AB17E47EB7332076CAE799AD28B5",
+        "namespace": "8b165b837fbd7cc1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "9265C997881DD7B01D55967B9D045CDBD5AEBE9321B20B5A2C1A60E5CF9514E6",
+        "namespace": "3c5fd12c590735de",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "804C8FA359600891DD13AF3D0FA6D31D50BF2CBE223E459BF585CDFED5018CD2",
+        "namespace": "89a07e8dd7bbf13c",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "9F96F938C6141D0BB53D0D1905567B54BE6D7C3DE6B302D619293622B96A2BCD",
+        "namespace": "ab83a179fd4b286a",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "1E88BE7B85F8F02F7E965D5488A8D0019CAB519770FC6DC80998788DF1D000C0",
+        "namespace": "69cf368a9f691d61",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "A5089D1BA0A23C04DC7CC8C02F504A60F2EFCD43CA15E56855DE32C40D6199DD",
+        "namespace": "67952e43be4c52df",
+        "rule_id": "DET-01"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-01",
+      "rule_version": "1.0.1",
+      "dataset_id": "dev",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "failure_count": "12",
+      "start": "1770400708",
+      "end": "1770400939"
+    },
+    "elapsed_ms": 450
+  },
+  {
+    "name": "DET-02",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:14.5973267Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788714.52",
+    "search_seconds": 0.074,
+    "keys": [
+      {
+        "key": "890D53FA3A6215E44AD6D592312F881A81C2B7513AEFD45203F4BB830E4E0A5F",
+        "namespace": "b1695e70b650d753",
+        "rule_id": "DET-02"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-02",
+      "rule_version": "1.0.1",
+      "dataset_id": "dev",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "distinct_users": "6",
+      "targets": "[redacted]",
+      "failure_count": "6",
+      "start": "1770974655",
+      "end": "1770974700"
+    },
+    "elapsed_ms": 353
+  },
+  {
+    "name": "DET-03",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:14.9536231Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788714.53",
+    "error": "job FAILED",
+    "elapsed_ms": 331
+  },
+  {
+    "name": "DET-04",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:15.2869468Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 7,
+    "sid": "1797788715.54",
+    "search_seconds": 0.061,
+    "keys": [
+      {
+        "key": "567C0073CDBE6FF8F2EB4C957E8659D55FFB9F487A16E2CBEE9606E480F2F039",
+        "namespace": "525204c8af088e7f",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "923C6A9A2C337D793A0EDEF64116D1D14BD0BDA30FC3D1BBDA6575B208FA1D0C",
+        "namespace": "619fabc6b597cd1f",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "165F7FE183F6F6DD7870D10A3D9DA5040F35596756573947E1C941447B5E0E77",
+        "namespace": "74a99045b1be5a60",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "AB584846634B455FB34BBBC9D8BBC2F4F582B79B164EA8278B0B7C3DDF3E5247",
+        "namespace": "7af5e57993c903b6",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "9FA7E4877CC87254B31634A2FE7E22F82F8BDEE0729B355CD5A5D6B05432EB67",
+        "namespace": "b35a2a911e691511",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "F40F6BE8E82C6934C78105E90E14A6274C3723037666FEB35EFEF58A29F44FFE",
+        "namespace": "b6e9bfe5230407e4",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "069979FE117926EE9B700B79604BC7D5C45766826C827FB930916EA3E55C4595",
+        "namespace": "d9e9f9613b4e386b",
+        "rule_id": "DET-04"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-04",
+      "rule_version": "1.0.1",
+      "dataset_id": "dev",
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "detection_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "hash_type": "[redacted]",
+      "file_path": "[redacted]",
+      "action": "allow",
+      "status": "completed",
+      "event_time": "2026-02-10T02:37:54Z"
+    },
+    "elapsed_ms": 352
+  },
+  {
+    "name": "history",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:15.6400493Z",
+    "status": "ok",
+    "pages": 52,
+    "rows": 155,
+    "sid": "1797788715.55",
+    "search_seconds": 0.07,
+    "example": {
+      "namespace": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "status": "success",
+      "src_ip": "[redacted]",
+      "app": "[redacted]",
+      "device": "[redacted]",
+      "event_time": "2026-02-04T04:14:25Z"
+    },
+    "elapsed_ms": 1316
+  },
+  {
+    "name": "endpoint",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:16.9570697Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 3,
+    "sid": "1797788716.56",
+    "search_seconds": 0.073,
+    "example": {
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "records": [
+        "av_detection",
+        "process"
+      ],
+      "process_guid": "[redacted]",
+      "detection_id": "[redacted]"
+    },
+    "elapsed_ms": 331
+  },
+  {
+    "name": "users",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:17.2892609Z",
+    "status": "ok",
+    "pages": 12,
+    "rows": 35,
+    "sid": "1797788717.57",
+    "search_seconds": 0.014,
+    "example": {
+      "dataset_id": "dev",
+      "known_device": "[redacted]",
+      "namespace": "[redacted]",
+      "privileged": "[redacted]",
+      "role": "[redacted]",
+      "state": "[redacted]",
+      "user_id": "[redacted]"
+    },
+    "elapsed_ms": 523
+  },
+  {
+    "name": "assets",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:17.8138767Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788717.58",
+    "search_seconds": 0.013000000000000001,
+    "elapsed_ms": 316
+  },
+  {
+    "name": "source_coverage",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:18.1307468Z",
+    "status": "ok",
+    "pages": 10,
+    "rows": 28,
+    "sid": "1797788718.59",
+    "search_seconds": 0.014,
+    "example": {
+      "audit": "[redacted]",
+      "cutoff": "[redacted]",
+      "dataset_id": "dev",
+      "history": "[redacted]",
+      "namespace": "[redacted]",
+      "process_log": "[redacted]",
+      "success_log": "[redacted]",
+      "window_start": "[redacted]"
+    },
+    "elapsed_ms": 249
+  },
+  {
+    "name": "approved_activity",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:18.3812427Z",
+    "status": "ok",
+    "pages": 2,
+    "rows": 5,
+    "sid": "1797788718.60",
+    "search_seconds": 0.014,
+    "example": {
+      "activity": "[redacted]",
+      "dataset_id": "dev",
+      "issuer": "[redacted]",
+      "namespace": "[redacted]",
+      "subject": "[redacted]",
+      "ticket": "[redacted]",
+      "valid_from": "[redacted]",
+      "valid_to": "[redacted]"
+    },
+    "elapsed_ms": 330
+  },
+  {
+    "name": "trusted_networks",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:18.7126398Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788718.61",
+    "search_seconds": 0.019,
+    "example": {
+      "dataset_id": "dev",
+      "namespace": "[redacted]",
+      "network_type": "[redacted]",
+      "owner": "[redacted]",
+      "src_ip": "[redacted]"
+    },
+    "elapsed_ms": 334
+  },
+  {
+    "name": "ti_snapshot",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:19.0475946Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 8,
+    "sid": "1797788719.62",
+    "search_seconds": 0.014,
+    "example": {
+      "dataset_id": "dev",
+      "indicator": "[redacted]",
+      "namespace": "[redacted]",
+      "observed_at": "[redacted]",
+      "provider": "[redacted]",
+      "response": "[redacted]"
+    },
+    "elapsed_ms": 106
+  },
+  {
+    "name": "empty",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:19.1545644Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788719.63",
+    "search_seconds": 0.065,
+    "elapsed_ms": 313
+  },
+  {
+    "name": "forbidden_index",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:19.4682459Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788719.64",
+    "search_seconds": 0.051000000000000004,
+    "elapsed_ms": 323
+  },
+  {
+    "name": "unavailable",
+    "set": "dev",
+    "earliest": 1769992800,
+    "latest": 1771008000,
+    "utc": "2026-12-20T17:45:19.7922036Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788719.65",
+    "error": "job FAILED",
+    "elapsed_ms": 55
+  }
+]

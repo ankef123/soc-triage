@@ -1,0 +1,67 @@
+[
+  {
+    "id": "DS-01",
+    "name": "DS-01.log",
+    "url": "https://media.githubusercontent.com/media/splunk/attack_data/5950536c6392deaf5332da997ce41c48f4ac4e05/datasets/attack_techniques/T1110.001/azure_ad_high_number_of_failed_authentications_for_user/azuread.log",
+    "revision": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+    "path": "datasets/attack_techniques/T1110.001/azure_ad_high_number_of_failed_authentications_for_user/azuread.log",
+    "bytes": 105311,
+    "sha256": "1d5c729dc5e864ca2894cceae832ff4119f17a709e1ec33838b3f60baab3af87",
+    "obtained": "2026-12-20",
+    "license": "Apache-2.0 https://github.com/splunk/attack_data/blob/5950536c6392deaf5332da997ce41c48f4ac4e05/LICENSE",
+    "format": "NDJSON Azure Monitor",
+    "provenance": "Splunk Attack Data, Git LFS oid verified, recorded lab telemetry"
+  },
+  {
+    "id": "DS-02",
+    "name": "DS-02.log",
+    "url": "https://media.githubusercontent.com/media/splunk/attack_data/5950536c6392deaf5332da997ce41c48f4ac4e05/datasets/attack_techniques/T1110.003/azuread_highrisk/azure-audit.log",
+    "revision": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+    "path": "datasets/attack_techniques/T1110.003/azuread_highrisk/azure-audit.log",
+    "bytes": 5312,
+    "sha256": "5a16a7ce14735550230b2f770f47b6be3b7e9d57cabb95e8cd38b3778698c3aa",
+    "obtained": "2026-12-20",
+    "license": "Apache-2.0 https://github.com/splunk/attack_data/blob/5950536c6392deaf5332da997ce41c48f4ac4e05/LICENSE",
+    "format": "NDJSON Azure Monitor",
+    "provenance": "Splunk Attack Data, Git LFS oid verified, recorded lab telemetry"
+  },
+  {
+    "id": "DS-11",
+    "name": "DS-11.log",
+    "url": "https://media.githubusercontent.com/media/splunk/attack_data/5950536c6392deaf5332da997ce41c48f4ac4e05/datasets/attack_techniques/T1110.001/rdp_brute_sysmon/sysmon.log",
+    "revision": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+    "path": "datasets/attack_techniques/T1110.001/rdp_brute_sysmon/sysmon.log",
+    "bytes": 32475,
+    "sha256": "b015189928b8b892dfd7b3cb7e7314015bdfb8cc06019a59f68f3e46ca359b96",
+    "obtained": "2026-12-20",
+    "license": "Apache-2.0 https://github.com/splunk/attack_data/blob/5950536c6392deaf5332da997ce41c48f4ac4e05/LICENSE",
+    "format": "XML Sysmon",
+    "provenance": "Splunk Attack Data, Git LFS oid verified, recorded lab telemetry"
+  },
+  {
+    "id": "DS-07",
+    "name": "DS-07.log",
+    "url": "https://media.githubusercontent.com/media/splunk/attack_data/5950536c6392deaf5332da997ce41c48f4ac4e05/datasets/attack_techniques/T1110.001/azure_ad_successful_authentication_from_different_ips/azuread.log",
+    "revision": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+    "path": "datasets/attack_techniques/T1110.001/azure_ad_successful_authentication_from_different_ips/azuread.log",
+    "bytes": 58284,
+    "sha256": "7de7bf2e60ee2746ab4cabfb714ffc42e7a1d839e7b5f33b2b0d07f228266a86",
+    "obtained": "2026-12-20",
+    "license": "Apache-2.0 https://github.com/splunk/attack_data/blob/5950536c6392deaf5332da997ce41c48f4ac4e05/LICENSE",
+    "format": "NDJSON Azure Monitor",
+    "provenance": "Splunk Attack Data, Git LFS oid verified, recorded lab telemetry"
+  },
+  {
+    "id": "DS-11",
+    "name": "DS-11b.log",
+    "url": "https://media.githubusercontent.com/media/splunk/attack_data/5950536c6392deaf5332da997ce41c48f4ac4e05/datasets/attack_techniques/T1033/whoami_priv/whoami-priv-sysmon.log",
+    "revision": "5950536c6392deaf5332da997ce41c48f4ac4e05",
+    "path": "datasets/attack_techniques/T1033/whoami_priv/whoami-priv-sysmon.log",
+    "bytes": 3954,
+    "sha256": "80dfb133854d6d3a390632871f9f7d72c40afc7fedf314a13a927d527ed29a74",
+    "obtained": "2026-12-20",
+    "license": "Apache-2.0 https://github.com/splunk/attack_data/blob/5950536c6392deaf5332da997ce41c48f4ac4e05/LICENSE",
+    "format": "XML Sysmon",
+    "provenance": "Splunk Attack Data, Git LFS oid verified, recorded lab telemetry"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "version": "10.9.0.3",
+  "build": "ea9017c935fa",
+  "url": "https://download.splunk.com/products/splunk/releases/10.9.0.3/linux/splunk-10.9.0.3-ea9017c935fa-linux-amd64.tgz",
+  "sha256": "5f53ecf10e4d9f2912aed209b0d3301de6e2fde80f6245dbf6b767c41b36a75a",
+  "checksum_source": "https://download.splunk.com/products/splunk/releases/10.9.0.3/linux/splunk-10.9.0.3-ea9017c935fa-linux-amd64.tgz.sha256",
+  "obtained": "2026-12-20",
+  "bytes": 2164974288,
+  "distribution": "Splunk Enterprise Linux amd64, proprietary, not redistributed",
+  "checks": [
+    "Get-FileHash",
+    "hashlib.file_digest",
+    "tarfile path/link/size inspection"
+  ]
+}

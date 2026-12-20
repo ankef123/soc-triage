@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "known",
+    "status": 200,
+    "verdict": "malicious",
+    "age_s": 60
+  },
+  {
+    "mode": "not_found",
+    "status": 200,
+    "matches": []
+  },
+  {
+    "mode": "stale",
+    "status": 200,
+    "age_s": 259200,
+    "max_age_s": 86400,
+    "response": "clean"
+  },
+  {
+    "mode": "conflict",
+    "providers": [
+      {
+        "id": "A",
+        "response": "clean"
+      },
+      {
+        "id": "B",
+        "response": "malicious"
+      }
+    ]
+  },
+  {
+    "mode": "denied",
+    "status": 403
+  },
+  {
+    "mode": "timeout",
+    "delay_ms": 5000,
+    "timeout_ms": 1000
+  }
+]

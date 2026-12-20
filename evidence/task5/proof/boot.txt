@@ -1,0 +1,10 @@
+Stopping splunkd...
+Shutting down.  Please wait, as this may take a few minutes.
+...
+Stopping splunk helpers...
+
+Done.
+Systemd unit file installed at /etc/systemd/system/Splunkd.service.
+Configured as systemd managed service.
+active
+enabled

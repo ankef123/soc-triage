@@ -1,0 +1,127 @@
+[
+  {
+    "utc": "2026-12-20T17:45:28.4800282Z",
+    "web": 303,
+    "tls": "private CA + IP"
+  },
+  {
+    "identity": "lab_reader",
+    "roles": [
+      "lab_reader"
+    ]
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "name": "quality",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:45:28.5185516Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788728.92",
+    "search_seconds": 0.063,
+    "example": {
+      "index": "lab_auth",
+      "sourcetype": "lab:azure:normalized",
+      "count": "15",
+      "unique_ids": "15",
+      "first": "1674602011.943021",
+      "last": "1674602119.228931",
+      "time_errors": "0",
+      "n_users": "15",
+      "n_ip": "15",
+      "n_device": "0",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "15",
+      "n_ids": "15",
+      "n_app": "15",
+      "n_tenant": "15",
+      "n_host": "0"
+    },
+    "stats": [
+      {
+        "index": "lab_auth",
+        "sourcetype": "lab:azure:normalized",
+        "count": "15",
+        "unique_ids": "15",
+        "first": "1674602011.943021",
+        "last": "1674602119.228931",
+        "time_errors": "0",
+        "n_users": "15",
+        "n_ip": "15",
+        "n_device": "0",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "15",
+        "n_ids": "15",
+        "n_app": "15",
+        "n_tenant": "15",
+        "n_host": "0"
+      }
+    ],
+    "elapsed_ms": 327
+  },
+  {
+    "name": "DET-01",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:45:28.8470787Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788728.93",
+    "search_seconds": 0.061,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 321
+  },
+  {
+    "name": "DET-02",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:45:29.1700056Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788729.94",
+    "search_seconds": 0.058,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 321
+  },
+  {
+    "name": "DET-03",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:45:29.4926334Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788729.95",
+    "error": "job FAILED",
+    "elapsed_ms": 305
+  },
+  {
+    "name": "DET-04",
+    "set": "DS-07",
+    "earliest": 1674602010,
+    "latest": 1674602121,
+    "utc": "2026-12-20T17:45:29.8006678Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788729.96",
+    "search_seconds": 0.066,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 323
+  }
+]

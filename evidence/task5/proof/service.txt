@@ -1,0 +1,37 @@
+Sun Dec 20 05:50:52 PM UTC 2026
+MainPID=12601
+User=splunk
+Group=splunk
+ActiveState=active
+UnitFileState=enabled
+LISTEN 0      128    192.168.238.20:8089       0.0.0.0:*          
+LISTEN 0      128    192.168.238.20:8000       0.0.0.0:*          
+UTC 2026-12-20T17:50:52.825123+00:00
+version 10.9.0.3
+group Trial
+{'label': 'Splunk Enterprise   Splunk Analytics for Hadoop Download Trial', 'type': 'download-trial', 'status': 'VALID', 'quota': 524288000, 'expiration_time': 1802972494, 'stack_id': 'download-trial'}
+{'label': 'Splunk Forwarder', 'type': 'forwarder', 'status': 'VALID', 'quota': 1048576, 'expiration_time': 2147483647, 'stack_id': 'forwarder'}
+{'label': 'Splunk Free', 'type': 'free', 'status': 'VALID', 'quota': 524288000, 'expiration_time': 2147483647, 'stack_id': 'free'}
+lab_auth {'totalEventCount': 48, 'currentDBSizeMB': '1', 'minTime': '2023-01-23T21:29:03+0000', 'maxTime': '2023-08-01T19:55:31+0000'}
+lab_auth_model {'totalEventCount': 1358, 'currentDBSizeMB': '1', 'minTime': '2026-02-02T01:32:54+0000', 'maxTime': '2026-12-20T17:46:31+0000'}
+lab_endpoint {'totalEventCount': 25, 'currentDBSizeMB': '1', 'minTime': '2023-12-14T15:19:30+0000', 'maxTime': '2025-01-10T19:38:40+0000'}
+lab_endpoint_model {'totalEventCount': 215, 'currentDBSizeMB': '1', 'minTime': '2026-02-02T14:07:11+0000', 'maxTime': '2026-08-30T14:02:15+0000'}
+{'capabilities': ['search'], 'imported_roles': [], 'srchIndexesAllowed': ['lab_auth', 'lab_auth_model', 'lab_endpoint', 'lab_endpoint_model']}
+reader roles ['lab_reader']
+btool_OK
+action.webhook = 0
+disabled = 1
+enableSched = 0
+allowlist.soclab = ^http://192\.168\.238\.1:8001/task5$
+enable_allowlist = true
+Filesystem                          1B-blocks        Used   Available Use% Mounted on
+/dev/mapper/ubuntu--vg-ubuntu--lv 30465298432 15896936448 12994871296  56% /
+               total        used        free      shared  buff/cache   available
+Mem:            7894        1312         346          19        6560        6581
+Swap:           4095           0        4095
+700 socadmin review
+600 socadmin review/control_a.jsonl
+600 socadmin review/control_b.jsonl
+600 socadmin review/dev.jsonl
+600 socadmin review/pilot.jsonl
+review_denied

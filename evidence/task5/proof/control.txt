@@ -1,0 +1,10 @@
+Sun Dec 20 05:47:26 PM UTC 2026
+control_a lab_auth_model before (0, 0)
+control_a lab_auth_model after (558, 558) seconds 2.312 bytes 231288
+control_a lab_endpoint_model before (0, 0)
+control_a lab_endpoint_model after (92, 92) seconds 2.314 bytes 40623
+control_b lab_auth_model before (0, 0)
+control_b lab_auth_model after (557, 557) seconds 2.311 bytes 230795
+control_b lab_endpoint_model before (0, 0)
+control_b lab_endpoint_model after (92, 92) seconds 2.31 bytes 40602
+Sun Dec 20 05:47:36 PM UTC 2026

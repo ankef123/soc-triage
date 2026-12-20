@@ -1,0 +1,25 @@
+2026-12-20 | выборочные результаты инвентаризации, UTC
+Windows 11 Pro 10.0.26300, Intel Core i7-13700H, 14 cores / 20 logical
+Get-CimInstance Win32_OperatingSystem: total 33178200 KiB; initial free 5673688 KiB
+Get-PSDrive: D 182.95 GiB free; C 106.46 GiB free. NVMe WD PC SN560 1024209543168 B
+VMware Workstation 26.0.1 build-25688693
+vmrun -T ws list: 1 running, SOC-Lab-Splunk
+VMX numvcpus=8, memsize=8192, guestOS=ubuntu-64, ethernet0=nat, ethernet1=hostonly
+VMnet1 192.168.238.1, VMnet8 192.168.216.1. Host-only MAC matches second vNIC.
+SSH StrictHostKeyChecking=yes, UpdateHostKeys=no; existing known_hosts match. ICMP <1ms; TCP/22 success.
+Go go1.25.1 windows/amd64, Git 2.45.1.windows.1, OpenSSH_for_Windows_9.5p2, Python 3.13.2, PowerShell 7.7.0
+go build, modernc.org/sqlite v1.38.2, probe.exe: sqlite 3.50.3 readback 42
+Ubuntu 24.04.5 LTS noble, soc-lab, systemd-detect-virt: vmware
+2026-12-20 17:23:24 UTC; timedatectl: Etc/UTC, synchronized yes, NTP active
+ens33 UP 192.168.216.131/24 metric 100; default via 192.168.216.2 dev ens33
+ens34 UP 192.168.238.20/24; host-only, no gateway
+nproc 8; free -m: total 7894 available 7356 swap 4095
+lsblk: sda 60G; sda3 58G; ubuntu--vg-ubuntu--lv 29G
+df -B1 /: 30465298432 total, 21780762624 available before install
+apt list --upgradable (cached lists updated 17:17 UTC): 45 packages. No upgrade.
+vmstat -w 1 4, 17:26:56–17:26:59, omit boot sample: idle 100 100 100; free KiB 7197060 7198156 7198896
+Check after boot, 18:28:52 UTC: du -sh /opt/splunk/var/lib/splunk/lab_* (KiB)
+lab_auth 100, lab_auth_model 536, lab_endpoint 136, lab_endpoint_model 216
+LAB5-MULTI action.webhook=0 disabled=1 enableSched=0; matching scheduler lines 3
+pki/*.secret and *.key 0600; user-seed.conf absent after initialization
+Windows 18:29 UTC: Get-NetTCPConnection -State Listen -LocalPort 8001: receiver listening False

@@ -1,0 +1,43 @@
+[
+  {
+    "id": "DS-08",
+    "url": "https://botsdataset.s3.amazonaws.com/botsv3/botsv3_data_set.tgz",
+    "revision": "bb4a08dd8d1c8f16f153fea18ef8697c6c168c87",
+    "obtained": "2026-12-20",
+    "provenance": "Splunk/botsv3 legacy S3, Last-Modified 2020-06-01T19:42:59Z",
+    "license": "Historical README CC0-1.0, current repository Apache-2.0. No redistribution.",
+    "format": "Splunk 7.1.7 pre-indexed app .tgz",
+    "bytes": 335251397,
+    "sha256": "734b7af174347a1c0bda8bec4ed5d2e073c6075d98ff07cafac55c75b5153df1",
+    "legacy_md5": "d7ccca99a01cff070dff3c139cdc10eb",
+    "current_readme": "https://github.com/splunk/bots/blob/7f580cce22c48c86196c721b4c76ff19bbb2a4dc/botsv3/README.md",
+    "current_sha256": "bc7519b649a61564d83c435a10cc8652c89aad3614d6053d0ace653861a4bd92",
+    "status": "legacy MD5 matches, different SHA-256 from current release; structural inspection only, no extraction or import"
+  },
+  {
+    "id": "DS-09",
+    "url": "https://s3.amazonaws.com/botsdataset/botsv2/botsv2_data_set_attack_only.tgz",
+    "revision": "47d3f2528ae3a63ccb5156bdccc9bff403a850c5",
+    "license": "legacy CC0-1.0 / current full Apache-2.0",
+    "provenance": "Splunk/botsv2 README, legacy attack only, HEAD 200",
+    "checked": "2026-12-20",
+    "format": "pre-indexed tgz",
+    "bytes": 3439154275,
+    "sha256": null,
+    "status": "HEAD only, no current attack-only SHA-256 or verified expansion budget; full 24.7 GB expanded exceeds available space"
+  },
+  {
+    "id": "DS-06",
+    "url": "https://research.splunk.com/sources/588d6a99-14eb-4061-aec3-55cc54d11d6b/",
+    "checked": "2026-12-20",
+    "provenance": "Splunk Security Content, Defender 1116",
+    "status": "schema reference only; synthetic normalized events, no file copied"
+  },
+  {
+    "id": "DS-10",
+    "url": "https://research.splunk.com/sources/c620d5f3-53d6-4697-abf5-b2c8434e7ff9/",
+    "checked": "2026-12-20",
+    "provenance": "Splunk Security Content, Defender 1117",
+    "status": "schema reference only; synthetic normalized events, no file copied"
+  }
+]

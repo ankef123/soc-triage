@@ -1,0 +1,8 @@
+dev lab_auth_model before (170, 170)
+SKIP verified 29650fe36c5b7f0777218064a434bdc87a5f8c8d3c6f19d4627ba8fa91d7ec51
+dev lab_endpoint_model before (21, 21)
+SKIP verified bec3227267c6a7c857e881ef2e501f609ce799f7831e6a890280cd22adcf23cc
+pilot lab_auth_model before (54, 54)
+SKIP verified 4c78d23741c5b5240af8b239c5703dfed01f25877ad3429494e216c5f0ec10ad
+pilot lab_endpoint_model before (10, 10)
+SKIP verified 38b583f3df42e950277db5aa2029ec8502a1f7cf5b5b48ed2ba2abd228aceb65

@@ -1,0 +1,73 @@
+{
+  "dev": {
+    "cases": 24,
+    "exact": 22,
+    "missing": {
+      "AU-05/DET-03": 1,
+      "AU-07/DET-03": 1
+    },
+    "extra": {},
+    "negative": 4,
+    "unexpected_namespaces": 0,
+    "duplicates": 0,
+    "rows": {
+      "DET-01": 8,
+      "DET-02": 1,
+      "DET-03": 10,
+      "DET-04": 7
+    }
+  },
+  "pilot": {
+    "cases": 9,
+    "exact": 8,
+    "missing": {
+      "AU-05/DET-03": 1
+    },
+    "extra": {},
+    "negative": 0,
+    "unexpected_namespaces": 0,
+    "duplicates": 0,
+    "rows": {
+      "DET-01": 2,
+      "DET-02": 1,
+      "DET-03": 2,
+      "DET-04": 3
+    }
+  },
+  "control_a": {
+    "cases": 90,
+    "exact": 83,
+    "missing": {
+      "AU-05/DET-03": 4,
+      "AU-07/DET-03": 3
+    },
+    "extra": {},
+    "negative": 0,
+    "unexpected_namespaces": 0,
+    "duplicates": 0,
+    "rows": {
+      "DET-01": 28,
+      "DET-02": 2,
+      "DET-03": 30,
+      "DET-04": 30
+    }
+  },
+  "control_b": {
+    "cases": 90,
+    "exact": 83,
+    "missing": {
+      "AU-05/DET-03": 4,
+      "AU-07/DET-03": 3
+    },
+    "extra": {},
+    "negative": 0,
+    "unexpected_namespaces": 0,
+    "duplicates": 0,
+    "rows": {
+      "DET-01": 28,
+      "DET-02": 2,
+      "DET-03": 30,
+      "DET-04": 30
+    }
+  }
+}

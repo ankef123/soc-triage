@@ -1,0 +1,381 @@
+[
+  {
+    "utc": "2026-12-20T17:45:19.9121467Z",
+    "web": 303,
+    "tls": "private CA + IP"
+  },
+  {
+    "identity": "lab_reader",
+    "roles": [
+      "lab_reader"
+    ]
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "name": "quality",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:19.9482608Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788719.66",
+    "search_seconds": 0.062,
+    "example": {
+      "index": "lab_auth_model",
+      "sourcetype": "lab:model:auth",
+      "count": "54",
+      "unique_ids": "54",
+      "first": "1775000009",
+      "last": "1775254169",
+      "time_errors": "0",
+      "n_users": "54",
+      "n_ip": "52",
+      "n_device": "36",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "51",
+      "n_ids": "53",
+      "n_app": "51",
+      "n_tenant": "51",
+      "n_host": "1"
+    },
+    "stats": [
+      {
+        "index": "lab_auth_model",
+        "sourcetype": "lab:model:auth",
+        "count": "54",
+        "unique_ids": "54",
+        "first": "1775000009",
+        "last": "1775254169",
+        "time_errors": "0",
+        "n_users": "54",
+        "n_ip": "52",
+        "n_device": "36",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "51",
+        "n_ids": "53",
+        "n_app": "51",
+        "n_tenant": "51",
+        "n_host": "1"
+      },
+      {
+        "index": "lab_endpoint_model",
+        "sourcetype": "lab:model:endpoint",
+        "count": "10",
+        "unique_ids": "10",
+        "first": "1775151641",
+        "last": "1775288847",
+        "time_errors": "0",
+        "n_users": "2",
+        "n_ip": "0",
+        "n_device": "0",
+        "n_file": "8",
+        "n_process": "4",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "10"
+      }
+    ],
+    "elapsed_ms": 313
+  },
+  {
+    "name": "DET-01",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:20.2633274Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788720.67",
+    "search_seconds": 0.065,
+    "keys": [
+      {
+        "key": "8E99BC7B127608DC920B5EA6F73AFBBE73FD89FA252A6923E7C50324676E9011",
+        "namespace": "a9fe7e3685145df1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "81424572C7C73344F33D38956C6CA86CB2455DD95376BDC60CD8C04DC51858E3",
+        "namespace": "487245f2197c4ef2",
+        "rule_id": "DET-01"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-01",
+      "rule_version": "1.0.1",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "failure_count": "11",
+      "start": "1775076772",
+      "end": "1775076902"
+    },
+    "elapsed_ms": 322
+  },
+  {
+    "name": "DET-02",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:20.5866888Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788720.68",
+    "search_seconds": 0.062,
+    "keys": [
+      {
+        "key": "9BBBF05F9CD4AB838C94FA11BB36121AB366B479EB5174394D720705BFFCC484",
+        "namespace": "6d20f979aa7c0d2a",
+        "rule_id": "DET-02"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-02",
+      "rule_version": "1.0.1",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "distinct_users": "11",
+      "targets": "[redacted]",
+      "failure_count": "11",
+      "start": "1775006378",
+      "end": "1775006498"
+    },
+    "elapsed_ms": 322
+  },
+  {
+    "name": "DET-03",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:20.9110013Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788720.69",
+    "error": "job FAILED",
+    "elapsed_ms": 308
+  },
+  {
+    "name": "DET-04",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:21.2205720Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 3,
+    "sid": "1797788721.70",
+    "search_seconds": 0.064,
+    "keys": [
+      {
+        "key": "EB858851750975AEE057F320009ED750688A5C7C2373799C17F3E1D263AE7F54",
+        "namespace": "0b0a06b5b85a19bc",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "24D192132BCA5E29820845E3C0FD88C275F99958EB0026F52AB838893FCA75D2",
+        "namespace": "734a3303c210a816",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "C91613A9E734E73AC6722747C130C70C5B89DE04DE40A1C1EB5FFC4498B0B666",
+        "namespace": "776dc5ece23b74c9",
+        "rule_id": "DET-04"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-04",
+      "rule_version": "1.0.1",
+      "dataset_id": "pilot",
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "detection_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "hash_type": "[redacted]",
+      "file_path": "[redacted]",
+      "action": "allow",
+      "status": "completed",
+      "event_time": "2026-04-02T17:41:36Z"
+    },
+    "elapsed_ms": 318
+  },
+  {
+    "name": "history",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:21.5393092Z",
+    "status": "ok",
+    "pages": 17,
+    "rows": 51,
+    "sid": "1797788721.71",
+    "search_seconds": 0.069,
+    "example": {
+      "namespace": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "status": "failure",
+      "src_ip": "[redacted]",
+      "app": "[redacted]",
+      "event_time": "2026-04-01T01:21:26Z"
+    },
+    "elapsed_ms": 541
+  },
+  {
+    "name": "endpoint",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:22.0807121Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797788722.72",
+    "search_seconds": 0.066,
+    "example": {
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "records": [
+        "av_detection",
+        "process"
+      ],
+      "process_guid": "[redacted]",
+      "detection_id": "[redacted]"
+    },
+    "elapsed_ms": 331
+  },
+  {
+    "name": "users",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:22.4122545Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788722.73",
+    "search_seconds": 0.014,
+    "elapsed_ms": 318
+  },
+  {
+    "name": "assets",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:22.7314441Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788722.74",
+    "search_seconds": 0.013000000000000001,
+    "elapsed_ms": 324
+  },
+  {
+    "name": "source_coverage",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:23.0563567Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788723.75",
+    "search_seconds": 0.014,
+    "elapsed_ms": 321
+  },
+  {
+    "name": "approved_activity",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:23.3788170Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788723.76",
+    "search_seconds": 0.014,
+    "elapsed_ms": 322
+  },
+  {
+    "name": "trusted_networks",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:23.7015005Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788723.77",
+    "search_seconds": 0.018000000000000002,
+    "elapsed_ms": 321
+  },
+  {
+    "name": "ti_snapshot",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:24.0237522Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788724.78",
+    "search_seconds": 0.017,
+    "elapsed_ms": 346
+  },
+  {
+    "name": "empty",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:24.3705077Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788724.79",
+    "search_seconds": 0.076,
+    "elapsed_ms": 337
+  },
+  {
+    "name": "forbidden_index",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:24.7082017Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788724.80",
+    "search_seconds": 0.052000000000000005,
+    "elapsed_ms": 332
+  },
+  {
+    "name": "unavailable",
+    "set": "pilot",
+    "earliest": 1774992800,
+    "latest": 1775324000,
+    "utc": "2026-12-20T17:45:25.0409588Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788725.81",
+    "error": "job FAILED",
+    "elapsed_ms": 33
+  }
+]

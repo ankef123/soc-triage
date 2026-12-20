@@ -1,0 +1,9 @@
+{
+  "detections/DET-01.spl": "72b5ae1b9fbb4c8fc313b8b54fca85f5e73bc08885b7c54cd428db0de39cda27",
+  "detections/DET-02.spl": "1d345b54161de73f760f1d800a78fa002460328e2d04f3b1ca47d55e7d7d3f76",
+  "detections/DET-03.spl": "0a8ad814625bbcf0148c65b8f6c4e2e0d2ccca802eaa3301e24c0fb780f526ff",
+  "detections/DET-04.spl": "b73634bcaba37247f67429d3f1029ddb559ce3a524b01bb87bfb36bcfd49cd47",
+  "datasets/model/dev/manifest.json": "647f22b746dd6941d2246d913db5dbf83ba438a2e6db9b5b3eba4fccd9b25adf",
+  "scripts/lab/generate.py": "24e42508c33cbea4c7f23f9ace4cf605cad7e5d8138d210f1b58a39f988188d3",
+  "scripts/lab/normalize.py": "a447caa2aedf7f316689b048988881c074f986d3fc7d110dec9c3a262baf0281"
+}

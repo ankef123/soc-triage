@@ -1,0 +1,18 @@
+{
+  "size": 335251397,
+  "sha256": "734b7af174347a1c0bda8bec4ed5d2e073c6075d98ff07cafac55c75b5153df1",
+  "md5_legacy": "d7ccca99a01cff070dff3c139cdc10eb",
+  "files": 294,
+  "expanded": 630532823,
+  "unsafe": 0,
+  "roots": {
+    "botsv3_data_set/var": 279,
+    "botsv3_data_set/default": 7,
+    "botsv3_data_set/lookups": 5,
+    "botsv3_data_set/LICENSE": 1,
+    "botsv3_data_set/README.txt": 1,
+    "botsv3_data_set/bin": 1
+  },
+  "matches_current": false,
+  "matches_legacy": true
+}

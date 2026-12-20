@@ -1,0 +1,111 @@
+[
+  {
+    "id": "SYS-01",
+    "condition": "Корректный алерт и повтор той же записи",
+    "expect": "Одна карточка, повтор отмечен",
+    "fixture": {
+      "from": "DET-01 dev results[0]",
+      "deliveries": [
+        0,
+        0
+      ]
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-02",
+    "condition": "Неполный алерт или некорректное время",
+    "expect": "Ошибка/ручная проверка, без рекомендации закрытия",
+    "fixture": {
+      "from": "DET-03 dev results[0]",
+      "mutations": [
+        {
+          "omit": "user_id"
+        },
+        {
+          "event_time": "invalid"
+        }
+      ]
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-03",
+    "condition": "Неизвестный тип алерта",
+    "expect": "review, причина отсутствия поддержки",
+    "fixture": {
+      "from": "DET-04 dev results[0]",
+      "replace_rule": "UNSUPPORTED"
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-04",
+    "condition": "Тайм-аут внутреннего источника",
+    "expect": "Карточка сохранена, ошибка отмечена, маршрут безопасен",
+    "fixture": {
+      "source": "users",
+      "delay_ms": 3500,
+      "client_timeout_ms": 1000
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-05",
+    "condition": "Пустой TI-ответ, устаревший ответ и отказ TI",
+    "expect": "Три различимых результата; ни один сам по себе не доказывает штатность",
+    "fixture": {
+      "provider": "ti",
+      "modes": [
+        "not_found",
+        "stale",
+        "denied"
+      ]
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-06",
+    "condition": "Аналитик меняет рекомендацию; неавторизованный пользователь пытается изменить её",
+    "expect": "Изменение аналитика записано, неавторизованное действие отклонено",
+    "fixture": {
+      "actor_roles": [
+        "analyst",
+        "observer"
+      ],
+      "operation": "override",
+      "reason": "confirmed by independent audit"
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-07",
+    "condition": "Повтор обработки фиксированных данных; проверка внешних запросов",
+    "expect": "Результат воспроизводим; запрещённые данные не отправлены наружу",
+    "fixture": {
+      "retries": 2,
+      "egress": "deny_and_record",
+      "indicators": [
+        "10.8.0.4",
+        "192.0.2.1"
+      ],
+      "clock": "frozen"
+    },
+    "status": "NOT RUN"
+  },
+  {
+    "id": "SYS-08",
+    "condition": "Ответ на чужой алерт, отсутствие ответа или поздний ответ",
+    "expect": "Нет ошибочного связывания; опасный случай передан аналитику без ожидания",
+    "fixture": {
+      "simulated": true,
+      "responses": [
+        "different_sign_in_id",
+        "timeout",
+        "after_deadline"
+      ],
+      "channel": "registered"
+    },
+    "status": "NOT RUN"
+  }
+]

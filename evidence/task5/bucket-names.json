@@ -1,0 +1,9 @@
+{
+  "symantec:ep:risk:file": 2,
+  "symantec:ep:security:file": 1,
+  "symantec:ep:behavior:file": 6,
+  "symantec:ep:agent:file": 6,
+  "xmlwineventlog:microsoft-windows-sysmon/operational": 17,
+  "wineventlog:security": 15,
+  "wineventlog:system": 13
+}

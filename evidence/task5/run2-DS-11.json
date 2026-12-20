@@ -1,0 +1,127 @@
+[
+  {
+    "utc": "2026-12-20T17:45:30.1516903Z",
+    "web": 303,
+    "tls": "private CA + IP"
+  },
+  {
+    "identity": "lab_reader",
+    "roles": [
+      "lab_reader"
+    ]
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "name": "quality",
+    "set": "DS-11",
+    "earliest": 1736537585,
+    "latest": 1736537922,
+    "utc": "2026-12-20T17:45:30.1893500Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797788730.97",
+    "search_seconds": 0.06,
+    "example": {
+      "index": "lab_endpoint",
+      "sourcetype": "lab:sysmon:normalized",
+      "count": "23",
+      "unique_ids": "23",
+      "first": "1736537586.289909",
+      "last": "1736537920.991716",
+      "time_errors": "0",
+      "n_users": "0",
+      "n_ip": "23",
+      "n_device": "0",
+      "n_file": "0",
+      "n_process": "23",
+      "n_status": "0",
+      "n_ids": "0",
+      "n_app": "0",
+      "n_tenant": "0",
+      "n_host": "23"
+    },
+    "stats": [
+      {
+        "index": "lab_endpoint",
+        "sourcetype": "lab:sysmon:normalized",
+        "count": "23",
+        "unique_ids": "23",
+        "first": "1736537586.289909",
+        "last": "1736537920.991716",
+        "time_errors": "0",
+        "n_users": "0",
+        "n_ip": "23",
+        "n_device": "0",
+        "n_file": "0",
+        "n_process": "23",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "23"
+      }
+    ],
+    "elapsed_ms": 328
+  },
+  {
+    "name": "DET-01",
+    "set": "DS-11",
+    "earliest": 1736537585,
+    "latest": 1736537922,
+    "utc": "2026-12-20T17:45:30.5185205Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788730.98",
+    "search_seconds": 0.065,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 323
+  },
+  {
+    "name": "DET-02",
+    "set": "DS-11",
+    "earliest": 1736537585,
+    "latest": 1736537922,
+    "utc": "2026-12-20T17:45:30.8428011Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788730.99",
+    "search_seconds": 0.063,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 316
+  },
+  {
+    "name": "DET-03",
+    "set": "DS-11",
+    "earliest": 1736537585,
+    "latest": 1736537922,
+    "utc": "2026-12-20T17:45:31.1605743Z",
+    "status": "error",
+    "pages": 0,
+    "rows": 0,
+    "sid": "1797788731.100",
+    "error": "job FAILED",
+    "elapsed_ms": 296
+  },
+  {
+    "name": "DET-04",
+    "set": "DS-11",
+    "earliest": 1736537585,
+    "latest": 1736537922,
+    "utc": "2026-12-20T17:45:31.4577001Z",
+    "status": "empty",
+    "pages": 1,
+    "rows": 0,
+    "sid": "1797788731.101",
+    "search_seconds": 0.062,
+    "keys": [],
+    "duplicates": 0,
+    "elapsed_ms": 314
+  }
+]

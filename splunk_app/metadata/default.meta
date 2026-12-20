@@ -1,0 +1,12 @@
+[]
+access = read : [ admin, lab_reader ], write : [ admin ]
+export = none
+
+[props]
+export = system
+
+[transforms]
+export = system
+
+[lookups]
+export = system
