@@ -1,0 +1,21 @@
+test_cutoff (__main__.ContextTests.test_cutoff) ... ok
+test_dataset_episode (__main__.ContextTests.test_dataset_episode) ... ok
+test_late_arrival (__main__.ContextTests.test_late_arrival) ... ok
+test_no_labels (__main__.ContextTests.test_no_labels) ... ok
+test_tamper (__main__.ContextTests.test_tamper) ... ok
+test_legacy_template_regression (__main__.DesignTests.test_legacy_template_regression) ... ok
+test_pair_plan_on_dummy_cards (__main__.DesignTests.test_pair_plan_on_dummy_cards) ... ok
+test_strata_without_control_generation (__main__.DesignTests.test_strata_without_control_generation) ... ok
+test_bad_receipt (__main__.ImportTests.test_bad_receipt) ... ok
+test_changed_index_content_and_scope (__main__.ImportTests.test_changed_index_content_and_scope) ... ok
+test_changed_same_count (__main__.ImportTests.test_changed_same_count) ... ok
+test_exact_skip (__main__.ImportTests.test_exact_skip) ... ok
+test_first_once_only (__main__.ImportTests.test_first_once_only) ... ok
+test_missing_receipt (__main__.ImportTests.test_missing_receipt) ... ok
+test_partial_or_duplicate (__main__.ImportTests.test_partial_or_duplicate) ... ok
+test_timeout_keeps_reservation (__main__.ImportTests.test_timeout_keeps_reservation) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.192s
+
+OK

@@ -1,0 +1,12 @@
+dataset_id,namespace,host_id,owner,criticality,purpose,device,available_at
+pilot11,6d20f979aa7c0d2a,h245e2c9,uf51b794,standard,workstation,dfee3f39,2026-04-01T01:11:50Z
+pilot11,56b6f7618ca1fdee,h7ca6ce2,u10826be,standard,laptop,de475781,2026-04-01T10:04:41Z
+pilot11,a9fe7e3685145df1,hdd9c78b,u614152c,low,laptop,d38c3a9f,2026-04-01T20:45:15Z
+pilot11,487245f2197c4ef2,h5794bdc,u7cc5062,standard,workstation,d50be2d0,2026-04-02T05:57:54Z
+pilot11,0b0a06b5b85a19bc,hc59a79b,u8ecb160,low,workstation,d136be62,2026-04-02T17:31:36Z
+pilot11,734a3303c210a816,h9698c88,u1b546fb,standard,laptop,df1c090e,2026-04-03T02:39:27Z
+pilot11,52d0e5ea3097b7c3,ha2bb494,ubb0a73a,standard,workstation,df9a914d,2026-04-03T13:33:56Z
+pilot11,f9bedf6db3d01863,hfdd0b56,ubea5108,standard,workstation,d73c7133,2026-04-03T21:57:59Z
+pilot11,776dc5ece23b74c9,hf103e1e,uc1b27b0,standard,laptop,dd15fa80,2026-04-04T07:37:23Z
+pilot11,0d2adc4e7c4cfb56,hc279bb4,u194a8af,low,workstation,de4de8c9,2026-04-04T18:25:26Z
+pilot11,0558b6635a6d9c2e,ha10b105,u71860d5,standard,workstation,daa0f354,2026-04-05T03:30:50Z

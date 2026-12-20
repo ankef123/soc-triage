@@ -31,3 +31,9 @@ __pycache__/
 **/review/
 **/receipts/
 *.observed.jsonl
+
+**/control11_*/
+**/control11_*.jsonl
+**/generation.json
+**/control_*.jsonl
+**/soc-review-11.*/

@@ -5,7 +5,7 @@ if ! sudo test -d "$dst"; then sudo install -d -o socadmin -g splunk -m 750 "$ds
 test "$(sudo stat -c '%U:%G:%a' "$dst")" = socadmin:splunk:750
 case "$1" in
  recorded) files=(normalized/DS-*.jsonl);;
- dev|pilot|control_a|control_b|replay) files=(sets/"$1"/*.jsonl);;
+ dev11|pilot11|control11_a|control11_b|dev|pilot|control_a|control_b|replay) files=(sets/"$1"/*.jsonl);;
  *) exit 2;;
 esac
 for f in "${files[@]}"; do

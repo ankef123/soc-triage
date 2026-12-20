@@ -1,5 +1,5 @@
 # PowerShell 7.5+. Run from repository root.
-param([ValidateSet("dev","pilot","DS-01","DS-02","DS-07","DS-11","DS-11b","control_a","control_b","replay")][string]$Set="dev",
+param([ValidateSet("dev11","pilot11","dev","pilot","DS-01","DS-02","DS-07","DS-11","DS-11b","control_a","control_b","replay")][string]$Set="dev",
  [int]$PageSize=3,[int]$Timeout=90,[string]$WebhookSid="",[string]$OutFile="",[securestring]$CredentialSecret,[switch]$FromVM,[switch]$Preflight)
 $ErrorActionPreference="Stop"
 $cfg=Get-Content "$PSScriptRoot/lab.json" -Raw|ConvertFrom-Json
@@ -64,6 +64,9 @@ function Invoke-LabSearch([string]$Name,[string]$Query,[string]$Existing=""){
     }while($all.Count -lt $total)
     if($total -ne $all.Count){throw "row count mismatch"}
     $entry.rows=$total
+    if($Name -eq "DET-03" -and $Set -in "dev11","pilot11"){
+        $entry.reasons=@($all|ForEach-Object {[ordered]@{namespace=$_.namespace;reason=$_.reason}})
+    }
     if($Name -like 'DET-*' -or $Name -eq 'webhook'){
       $keys=foreach($r in $all){
         $tuple=foreach($k in 'rule_id','rule_version','dataset_id','namespace','tenant','user_id','src_ip','start','end','sign_in_id','host_id','detection_id'){[string]$r[$k]}
@@ -109,7 +112,11 @@ try{
   try{$null=Send-LabRequest '/services/server/settings';$log.Add(@{server_settings="allowed"})}
   catch{$log.Add(@{server_settings=$_.Exception.Message})}
   if($Preflight){return}
-  if($Set.StartsWith('DS-')){
+  $audit=$Set -in 'dev11','pilot11'
+  if($audit){
+    $m=Get-Content "datasets/model/v1.1/$Set/manifest.json" -Raw | ConvertFrom-Json
+    $lo=$m.earliest; $hi=$m.latest
+  }elseif($Set.StartsWith('DS-')){
     $q=(Get-Content evidence/task5/quality.json -Raw|ConvertFrom-Json -DateKind String).$Set
     $lo=([datetimeoffset]::Parse($q.first)).ToUnixTimeSeconds()-1
     $hi=([datetimeoffset]::Parse($q.last)).ToUnixTimeSeconds()+2
@@ -120,7 +127,9 @@ try{
   Invoke-LabSearch 'quality' ($base+' | eval skew=if(abs(_time-tonumber(ts))>0.001,1,0) | stats count dc(event_id) AS unique_ids min(_time) AS first max(_time) AS last sum(skew) AS time_errors count(user_id) AS n_users count(src_ip) AS n_ip count(device) AS n_device count(file_hash) AS n_file count(process_guid) AS n_process count(status) AS n_status count(sign_in_id) AS n_ids count(app) AS n_app count(tenant) AS n_tenant count(host_id) AS n_host by index sourcetype')
   foreach($n in 1..4){
     $id="DET-0$n"
-    $spl=(Get-Content "detections/$id.spl" -Raw).Trim().Replace('dataset_id="dev"',('dataset_id="'+$Set+'"'))
+    $rulePath=if($audit){"detections/v1.1/$id.spl"}else{"detections/$id.spl"}
+    $spl=(Get-Content $rulePath -Raw).Trim().Replace('dataset_id="dev"',('dataset_id="'+$Set+'"'))
+    if($audit){$spl=$spl.Replace('dataset_id="dev11"',('dataset_id="'+$Set+'"'))}
     Invoke-LabSearch $id $spl
   }
   if($Set -in 'dev','pilot'){

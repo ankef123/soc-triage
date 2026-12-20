@@ -1,0 +1,30 @@
+{
+  "receiver_processes": 0,
+  "ports": [
+    {
+      "utc": "2026-12-20T19:39:58.1536738Z",
+      "target": "192.168.238.20",
+      "port": 22,
+      "reachable": true
+    },
+    {
+      "utc": "2026-12-20T19:39:58.1591395Z",
+      "target": "192.168.238.20",
+      "port": 8000,
+      "reachable": false
+    },
+    {
+      "utc": "2026-12-20T19:40:00.1962461Z",
+      "target": "192.168.238.20",
+      "port": 8089,
+      "reachable": true
+    },
+    {
+      "utc": "2026-12-20T19:40:00.1974057Z",
+      "target": "192.168.238.20",
+      "port": 5432,
+      "reachable": false
+    }
+  ],
+  "receiver_listeners": 0
+}

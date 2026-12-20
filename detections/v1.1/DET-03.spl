@@ -1,0 +1,13 @@
+(index=lab_auth OR index=lab_auth_model) dataset_id="dev11" kind=login (status=success OR status=failure)
+| dedup dataset_id namespace tenant sign_in_id status
+| sort 0 + _time + event_id
+| eval good=if(status="success",1,0), bad=if(status="failure",1,0), seen_device=if(good=1 AND isnotnull(device),1,0)
+| streamstats time_window=10m sum(bad) AS failures BY dataset_id namespace tenant src_ip user_id
+| streamstats time_window=24h sum(good) AS prior sum(seen_device) AS prior_devices BY dataset_id namespace tenant user_id
+| streamstats time_window=24h sum(good) AS ip_seen BY dataset_id namespace tenant src_ip user_id
+| eval device_key=coalesce(device,"__absent__")
+| streamstats time_window=24h sum(seen_device) AS device_seen BY dataset_id namespace tenant user_id device_key
+| eval reason=case(idp_provider="entra_model" AND idp_risk_event="anonymizedIPAddress" AND idp_observed_at=event_time,"anonymous_ip",failures>=5,"after_failures",prior>1 AND isnotnull(src_ip) AND ip_seen=1,"new_ip",prior_devices>1 AND isnotnull(device) AND device_seen=1,"new_device")
+| where good=1 AND isnotnull(reason)
+| eval rule_id="DET-03", rule_version="1.1.0"
+| table rule_id rule_version dataset_id namespace tenant src_ip user_id sign_in_id event_time reason device app

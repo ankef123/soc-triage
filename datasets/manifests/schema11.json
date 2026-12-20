@@ -1,0 +1,23 @@
+{
+  "version": "1.1",
+  "base": "1.0",
+  "provider_reference": "https://learn.microsoft.com/en-us/graph/api/resources/signin?view=graph-rest-1.0",
+  "successful_login": {
+    "idp_provider": [
+      "entra_model"
+    ],
+    "idp_risk_event": [
+      "none",
+      "anonymizedIPAddress"
+    ],
+    "idp_observed_at": "UTC ISO 8601, same instant as login; single normalized riskEventTypes_v2 value"
+  },
+  "lookup": {
+    "available_at": "UTC ISO 8601, first visible in model snapshot"
+  },
+  "namespace_key": [
+    "dataset_id",
+    "namespace"
+  ],
+  "cutoff": "source_coverage.cutoff, inclusive"
+}

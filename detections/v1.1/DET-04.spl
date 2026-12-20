@@ -1,0 +1,6 @@
+(index=lab_endpoint OR index=lab_endpoint_model) dataset_id="dev11" (kind=av_detection OR kind=av_action)
+| dedup dataset_id namespace event_id
+| stats count(eval(kind="av_detection" AND event_code=1116)) AS signals values(eval(if(kind="av_detection",event_time,null()))) AS event_time values(file_hash) AS file_hash values(hash_type) AS hash_type values(file_path) AS file_path latest(action) AS action latest(action_status) AS action_status BY dataset_id namespace host_id detection_id
+| where signals>0 AND (isnotnull(file_hash) OR isnotnull(file_path))
+| eval rule_id="DET-04", rule_version="1.1.0", action=coalesce(action,"unobserved"), status=coalesce(action_status,"unobserved")
+| table rule_id rule_version dataset_id namespace host_id detection_id file_hash hash_type file_path action status event_time

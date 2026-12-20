@@ -1,0 +1,10 @@
+(index=lab_auth OR index=lab_auth_model) dataset_id="dev11" kind=login status=failure
+| dedup dataset_id namespace tenant sign_in_id
+| sort 0 + _time + event_id
+| streamstats time_window=10m count AS failure_count dc(user_id) AS distinct_users values(user_id) AS targets min(_time) AS start BY dataset_id namespace tenant src_ip
+| where distinct_users>=4
+| eval end=_time
+| sort 0 - distinct_users - failure_count + end
+| dedup dataset_id namespace tenant src_ip
+| eval rule_id="DET-02", rule_version="1.1.0"
+| table rule_id rule_version dataset_id namespace tenant src_ip distinct_users targets failure_count start end

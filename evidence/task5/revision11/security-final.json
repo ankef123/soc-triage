@@ -1,0 +1,24 @@
+{
+  "head": "ed7eb51a04f047258c25f59912ccba0dc646fcef",
+  "objects": {
+    "blob": 140,
+    "tree": 25,
+    "commit": 2
+  },
+  "paths_in_history": 139,
+  "worktree_files": 195,
+  "checks": [
+    "private_key",
+    "access_token",
+    "authorization",
+    "secret_literal",
+    "embedded_credentials",
+    "private_record",
+    "control_seed",
+    "raw_source",
+    "archive_or_binary",
+    "sensitive_path",
+    "symlink"
+  ],
+  "findings": []
+}

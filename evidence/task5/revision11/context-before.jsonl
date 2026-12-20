@@ -1,0 +1,9 @@
+{"sid": "1797795560.122", "dataset": "dev11", "rows": 3, "categories": ["assets", "source_coverage", "users"], "exact": true}
+{"sid": "1797795561.123", "dataset": "dev11", "rows": 4, "categories": ["assets", "source_coverage", "ti_snapshot", "users"], "exact": true}
+{"sid": "1797795561.124", "dataset": "dev11", "rows": 4, "categories": ["approved_activity", "assets", "source_coverage", "users"], "exact": true}
+{"sid": "1797795561.125", "dataset": "dev11", "rows": 5, "categories": ["approved_activity", "assets", "source_coverage", "trusted_networks", "users"], "exact": true}
+{"sid": "1797795562.126", "dataset": "pilot11", "rows": 13, "categories": ["assets", "source_coverage", "users"], "exact": true}
+{"sid": "1797795562.127", "dataset": "pilot11", "rows": 4, "categories": ["approved_activity", "assets", "source_coverage", "users"], "exact": true}
+{"sid": "1797795562.128", "dataset": "pilot11", "rows": 5, "categories": ["approved_activity", "assets", "source_coverage", "ti_snapshot", "users"], "exact": true}
+{"sid": "1797795562.129", "dataset": "pilot11", "rows": 5, "categories": ["approved_activity", "assets", "source_coverage", "trusted_networks", "users"], "exact": true}
+{"sid": "1797795563.130", "cleared": true}

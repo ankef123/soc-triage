@@ -1,0 +1,405 @@
+[
+  {
+    "utc": "2026-12-20T19:38:24.0109830Z",
+    "tls": "private CA + IP",
+    "web": 303
+  },
+  {
+    "body_bytes": 14018,
+    "login_page": 200
+  },
+  {
+    "roles": [
+      "lab_reader"
+    ],
+    "identity": "lab_reader"
+  },
+  {
+    "role_list": "allowed"
+  },
+  {
+    "license_list": "HTTP 403 /services/licenser/licenses"
+  },
+  {
+    "server_settings": "HTTP 403 /services/server/settings"
+  },
+  {
+    "name": "quality",
+    "set": "dev11",
+    "earliest": 1769992800,
+    "latest": 1771044000,
+    "utc": "2026-12-20T19:38:24.2458871Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 2,
+    "sid": "1797795504.112",
+    "search_seconds": 0.068,
+    "example": {
+      "index": "lab_auth_model",
+      "sourcetype": "lab:model:auth",
+      "count": "171",
+      "unique_ids": "171",
+      "first": "1769995974",
+      "last": "1771013851",
+      "time_errors": "0",
+      "n_users": "171",
+      "n_ip": "159",
+      "n_device": "96",
+      "n_file": "0",
+      "n_process": "0",
+      "n_status": "156",
+      "n_ids": "168",
+      "n_app": "155",
+      "n_tenant": "156",
+      "n_host": "2"
+    },
+    "stats": [
+      {
+        "index": "lab_auth_model",
+        "sourcetype": "lab:model:auth",
+        "count": "171",
+        "unique_ids": "171",
+        "first": "1769995974",
+        "last": "1771013851",
+        "time_errors": "0",
+        "n_users": "171",
+        "n_ip": "159",
+        "n_device": "96",
+        "n_file": "0",
+        "n_process": "0",
+        "n_status": "156",
+        "n_ids": "168",
+        "n_app": "155",
+        "n_tenant": "156",
+        "n_host": "2"
+      },
+      {
+        "index": "lab_endpoint_model",
+        "sourcetype": "lab:model:endpoint",
+        "count": "21",
+        "unique_ids": "21",
+        "first": "1770041231",
+        "last": "1770797805",
+        "time_errors": "0",
+        "n_users": "4",
+        "n_ip": "0",
+        "n_device": "0",
+        "n_file": "18",
+        "n_process": "7",
+        "n_status": "0",
+        "n_ids": "0",
+        "n_app": "0",
+        "n_tenant": "0",
+        "n_host": "21"
+      }
+    ],
+    "elapsed_ms": 380
+  },
+  {
+    "name": "DET-01",
+    "set": "dev11",
+    "earliest": 1769992800,
+    "latest": 1771044000,
+    "utc": "2026-12-20T19:38:24.6521065Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 8,
+    "sid": "1797795504.113",
+    "search_seconds": 0.063,
+    "keys": [
+      {
+        "key": "EE0C390C24DD17B6A6F0C25D6B8098DB2A2A1F78084E429AC6454571420641E3",
+        "namespace": "397af547b3a777e1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "1876E93598956AB57960A0B26096BF0D4508856B5504F87E0730E4E4EDC09520",
+        "namespace": "3688c39b24ca75ac",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "320CCD2D167F39ED9477857A36E50258787C6E3000A552CCC27BDD77FF0F753E",
+        "namespace": "8b165b837fbd7cc1",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "E501D9CD084C6DABDEB0CB187296357F298EED32EA896CD773F2BE193B9CB40E",
+        "namespace": "3c5fd12c590735de",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "EBD2A355B0430CD1F1D2798F6954C9A3ADE72971C1AC44628E01AD2C51823A98",
+        "namespace": "89a07e8dd7bbf13c",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "7C66BDC90E6C8D525EF431A010BCCD9A18374E17E53CA2B51906008DC72BC8BD",
+        "namespace": "ab83a179fd4b286a",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "8873C1548F483A742A3CC5A377A9D4996568C0FC98755ADA8226271FB2FCB8AE",
+        "namespace": "69cf368a9f691d61",
+        "rule_id": "DET-01"
+      },
+      {
+        "key": "3A0DAEC50AD38199847D593E5B82F89960B4FE52E11C402F9236FA9B477E49C6",
+        "namespace": "67952e43be4c52df",
+        "rule_id": "DET-01"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-01",
+      "rule_version": "1.1.0",
+      "dataset_id": "dev11",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "failure_count": "12",
+      "start": "1770400708",
+      "end": "1770400939"
+    },
+    "elapsed_ms": 408
+  },
+  {
+    "name": "DET-02",
+    "set": "dev11",
+    "earliest": 1769992800,
+    "latest": 1771044000,
+    "utc": "2026-12-20T19:38:25.0728149Z",
+    "status": "ok",
+    "pages": 1,
+    "rows": 1,
+    "sid": "1797795505.114",
+    "search_seconds": 0.061,
+    "keys": [
+      {
+        "key": "021D769F216FB8ECABD086DBAADFCE3BF38512C4F72C04AC6DAE473DCA3A49C1",
+        "namespace": "b1695e70b650d753",
+        "rule_id": "DET-02"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-02",
+      "rule_version": "1.1.0",
+      "dataset_id": "dev11",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "distinct_users": "6",
+      "targets": "[redacted]",
+      "failure_count": "6",
+      "start": "1770974655",
+      "end": "1770974700"
+    },
+    "elapsed_ms": 337
+  },
+  {
+    "name": "DET-03",
+    "set": "dev11",
+    "earliest": 1769992800,
+    "latest": 1771044000,
+    "utc": "2026-12-20T19:38:25.4266096Z",
+    "status": "ok",
+    "pages": 4,
+    "rows": 12,
+    "sid": "1797795505.115",
+    "search_seconds": 0.064,
+    "reasons": [
+      {
+        "namespace": "3688c39b24ca75ac",
+        "reason": "after_failures"
+      },
+      {
+        "namespace": "8b165b837fbd7cc1",
+        "reason": "after_failures"
+      },
+      {
+        "namespace": "deb1cd680ab08dff",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "95a4560b712f1a02",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "397af547b3a777e1",
+        "reason": "after_failures"
+      },
+      {
+        "namespace": "765a4bfa06563c28",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "24e0bb9a6b64b9c7",
+        "reason": "anonymous_ip"
+      },
+      {
+        "namespace": "5bb0e2869ffd5b5b",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "26d20066df7d5525",
+        "reason": "anonymous_ip"
+      },
+      {
+        "namespace": "b86fe04718ac04b5",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "38f4306008e6afc8",
+        "reason": "new_ip"
+      },
+      {
+        "namespace": "67952e43be4c52df",
+        "reason": "after_failures"
+      }
+    ],
+    "keys": [
+      {
+        "key": "A4F31BE5DA3E2DD085864A41486493BA127E69CFB8225F24F51B4C2228B60CA2",
+        "namespace": "3688c39b24ca75ac",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "C3B15825D69EE033B222C2331E58D61EA6A95E7206CAC65128D92095F029FC14",
+        "namespace": "8b165b837fbd7cc1",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "904FFC1E889400864DA0E25560F66C7CA0252477EC663BB4329666D0721B8FA3",
+        "namespace": "deb1cd680ab08dff",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "A581F6FCC129FA6AFD91533CB369D4F54B10818A192B3E2778E0EC93E77FDD2C",
+        "namespace": "95a4560b712f1a02",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "E611D2EDDC64ED61171D8D64F6348199A1C7383950CD592C616192A1F89C6E1A",
+        "namespace": "397af547b3a777e1",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "DF856DA44C017FFBB9D5C65DB0A8BBB32637E6A9D12EAF04B20BE6BFA1D5BDDE",
+        "namespace": "765a4bfa06563c28",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "1CFE2A7B5D40A6C48446A2F05463D71FAB3124ACDBFF5AB56B1E54B58E3EDAFC",
+        "namespace": "24e0bb9a6b64b9c7",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "C460865BBC4E07C5C56511AAAA99D2C25099632EEABBBD40B451A670104A0E9B",
+        "namespace": "5bb0e2869ffd5b5b",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "176F373A833DA75E6D11E8C8DA38B394DCA8BFDDFF6D7E7793097A0B7A7744A8",
+        "namespace": "26d20066df7d5525",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "CFC57C6483682CC59AD0DC90F15104651291829F5E44DDE352B5972D6A5AE22D",
+        "namespace": "b86fe04718ac04b5",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "3D588ED22B7C0CBE7AFF6D6648486FFD782B8DCC8451D2E0E93FAE0BDC8FCE4F",
+        "namespace": "38f4306008e6afc8",
+        "rule_id": "DET-03"
+      },
+      {
+        "key": "AF3A42CAD171E46D9BBA4FC331C9945EDC49141B77B51A56239E80C71EB57B99",
+        "namespace": "67952e43be4c52df",
+        "rule_id": "DET-03"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-03",
+      "rule_version": "1.1.0",
+      "dataset_id": "dev11",
+      "namespace": "[redacted]",
+      "tenant": "[redacted]",
+      "src_ip": "[redacted]",
+      "user_id": "[redacted]",
+      "sign_in_id": "[redacted]",
+      "event_time": "2026-02-02T03:18:17Z",
+      "reason": "after_failures",
+      "device": "[redacted]",
+      "app": "[redacted]"
+    },
+    "elapsed_ms": 395
+  },
+  {
+    "name": "DET-04",
+    "set": "dev11",
+    "earliest": 1769992800,
+    "latest": 1771044000,
+    "utc": "2026-12-20T19:38:25.8327948Z",
+    "status": "ok",
+    "pages": 3,
+    "rows": 7,
+    "sid": "1797795505.116",
+    "search_seconds": 0.054,
+    "keys": [
+      {
+        "key": "BED5C4567A0DA77085473E0EB97108E981314A2C208A3BDCE7FF0BD606FADF8F",
+        "namespace": "525204c8af088e7f",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "D35878B5840878A9004292C24CB3C4CA304EA4A541D65361CA9BC6083DC6D18A",
+        "namespace": "619fabc6b597cd1f",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "012261CE1210AAC2D6101A697790406783AFF616BC70DA7A348CC10928866984",
+        "namespace": "74a99045b1be5a60",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "95EC5BBDF4A62F025DBF4BA3E050646E1002614A79A0348EAB263018972CBA55",
+        "namespace": "7af5e57993c903b6",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "05DE01A6BEE661A6A6E3E0154FD92D3606EC73C163103416C11023A521E6DCC4",
+        "namespace": "b35a2a911e691511",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "34230D68C23C6F104AC9817ED6F340EBBD2ED9BFE82236900615488F68708EDD",
+        "namespace": "b6e9bfe5230407e4",
+        "rule_id": "DET-04"
+      },
+      {
+        "key": "F33585B3DC23492ADEB950DDBB6947EC2BBC99BE8AF493E3F0C64B02BF5587A7",
+        "namespace": "d9e9f9613b4e386b",
+        "rule_id": "DET-04"
+      }
+    ],
+    "duplicates": 0,
+    "example": {
+      "rule_id": "DET-04",
+      "rule_version": "1.1.0",
+      "dataset_id": "dev11",
+      "namespace": "[redacted]",
+      "host_id": "[redacted]",
+      "detection_id": "[redacted]",
+      "file_hash": "[redacted]",
+      "hash_type": "[redacted]",
+      "file_path": "[redacted]",
+      "action": "allow",
+      "status": "completed",
+      "event_time": "2026-02-10T02:37:54Z"
+    },
+    "elapsed_ms": 397
+  }
+]

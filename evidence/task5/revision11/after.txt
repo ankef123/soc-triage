@@ -1,0 +1,67 @@
+Sun Dec 20 07:41:01 PM UTC 2026
+df51022d-8634-4fa8-aafe-72e1a648270a
+2026-12-20 19:39:49
+lo               UNKNOWN        127.0.0.1/8 
+ens33            UP             192.168.216.131/24 metric 100 
+ens34            UP             192.168.238.20/24 
+default via 192.168.216.2 dev ens33 proto dhcp src 192.168.216.131 metric 100 
+192.168.216.0/24 dev ens33 proto kernel scope link src 192.168.216.131 metric 100 
+192.168.216.2 dev ens33 proto dhcp scope link src 192.168.216.131 metric 100 
+192.168.238.0/24 dev ens34 proto kernel scope link src 192.168.238.20 
+active
+active
+active
+enabled
+enabled
+MainPID=1139
+User=splunk
+ActiveEnterTimestamp=Sun 2026-12-20 19:39:55 UTC
+table inet soc_lab {
+	chain input {
+		type filter hook input priority filter - 10; policy accept;
+		iifname "lo" accept
+		tcp dport 5432 counter packets 5 bytes 260 drop
+		iifname "ens34" ip saddr 192.168.238.1 ip daddr 192.168.238.20 tcp dport { 8000, 8089 } counter packets 2562 bytes 447945 accept
+		tcp dport { 8000, 8089 } counter packets 4 bytes 208 drop
+	}
+}
+LISTEN 0      128    192.168.238.20:8089       0.0.0.0:*          
+LISTEN 0      128    192.168.238.20:8000       0.0.0.0:*          
+LISTEN 0      4096          0.0.0.0:22         0.0.0.0:*          
+LISTEN 0      200           0.0.0.0:5432       0.0.0.0:*          
+LISTEN 0      4096             [::]:22            [::]:*          
+action.webhook = 0
+disabled = 1
+enableSched = 0
+UTC 2026-12-20T19:41:01.819868+00:00
+version 10.9.0.3
+group Trial
+{'label': 'Splunk Enterprise   Splunk Analytics for Hadoop Download Trial', 'type': 'download-trial', 'status': 'VALID', 'quota': 524288000, 'expiration_time': 1802972494, 'stack_id': 'download-trial'}
+{'label': 'Splunk Forwarder', 'type': 'forwarder', 'status': 'VALID', 'quota': 1048576, 'expiration_time': 2147483647, 'stack_id': 'forwarder'}
+{'label': 'Splunk Free', 'type': 'free', 'status': 'VALID', 'quota': 524288000, 'expiration_time': 2147483647, 'stack_id': 'free'}
+lab_auth {'totalEventCount': 48, 'currentDBSizeMB': '1', 'minTime': '2023-01-23T21:29:03+0000', 'maxTime': '2023-08-01T19:55:31+0000'}
+lab_auth_model {'totalEventCount': 1585, 'currentDBSizeMB': '1', 'minTime': '2026-02-02T01:32:54+0000', 'maxTime': '2026-12-20T17:46:31+0000'}
+lab_endpoint {'totalEventCount': 25, 'currentDBSizeMB': '1', 'minTime': '2023-12-14T15:19:30+0000', 'maxTime': '2025-01-10T19:38:40+0000'}
+lab_endpoint_model {'totalEventCount': 246, 'currentDBSizeMB': '1', 'minTime': '2026-02-02T14:07:11+0000', 'maxTime': '2026-08-30T14:02:15+0000'}
+{'capabilities': ['search'], 'imported_roles': [], 'srchIndexesAllowed': ['lab_auth', 'lab_auth_model', 'lab_endpoint', 'lab_endpoint_model']}
+reader roles ['lab_reader']
+loopback TCP 5432 OK
+KV ready
+DET-01 scheduled False webhook 0
+DET-02 scheduled False webhook 0
+DET-03 scheduled False webhook 0
+DET-04 scheduled False webhook 0
+LAB5-MULTI scheduled False webhook 0
+V11-DET-01 scheduled False webhook 0
+V11-DET-02 scheduled False webhook 0
+V11-DET-03 scheduled False webhook 0
+V11-DET-04 scheduled False webhook 0
+9d05c196bbd6ee759a32f1d4a953d0e41667110ea84d2e148ebec488e48572e1  /opt/splunk/etc/apps/soc_lab/lookups/users.csv
+90c9c676dfb2c3297ab36c1d7d2192a62aab6cdeeb4f82a41935f28c1b389488  /opt/splunk/etc/apps/soc_lab/lookups/soc_lab_assets.csv
+cf89be9b45f62f45da69a1b479e160af2e81698ed33cb918ecbd1b1a87effdf8  /opt/splunk/etc/apps/soc_lab/lookups/trusted_networks.csv
+02e70ff127a8d80a6a326d7c9eb1afbc66ff75b9cb948863e1fcec8c206513a2  /opt/splunk/etc/apps/soc_lab/lookups/approved_activity.csv
+d76a4423c110b326ad0cc44fb2b4af624490ec2ca1989c06acd464b85a709267  /opt/splunk/etc/apps/soc_lab/lookups/ti_snapshot.csv
+e348acf6142cf2ec4ebd3e0bbd58dc835e28d984fad0c80c0de6cf71205b62cf  /opt/splunk/etc/apps/soc_lab/lookups/source_coverage.csv
+c51b99561b8c5cd39de690162986c5348d1546527d9ac0cc5e8e8b96bb031ad0  /opt/splunk/etc/apps/soc_lab/lookups/lab11_scope.csv
+700 socadmin
+Sun Dec 20 07:41:02 PM UTC 2026

@@ -1,0 +1,4 @@
+dataset_id,namespace,activity,subject,issuer,ticket,valid_from,valid_to,available_at
+pilot11,a9fe7e3685145df1,old_job_credential,u614152c,job_owner,b8f5428a3c03a506,2026-03-31T20:55:15Z,2026-04-01T21:25:15Z,2026-04-01T20:45:15Z
+pilot11,0b0a06b5b85a19bc,package_deployment,a3e22760c93dd572cead08f1831b57f9e528a11a13118b6ed82a9fa559da18c2,release_manager,c1f6f0e933493d84,2026-04-01T17:41:36Z,2026-04-02T18:11:36Z,2026-04-02T17:31:36Z
+pilot11,52d0e5ea3097b7c3,vpn,198.51.100.16,ubb0a73a,a035077b0a370754,2026-04-02T13:43:56Z,2026-04-03T14:13:56Z,2026-04-03T13:33:56Z

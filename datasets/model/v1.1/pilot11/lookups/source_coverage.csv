@@ -1,0 +1,12 @@
+dataset_id,namespace,window_start,cutoff,success_log,history,process_log,audit,available_at
+pilot11,6d20f979aa7c0d2a,2026-03-31T23:21:50Z,2026-04-01T01:26:50Z,complete,available,not_collected,complete,2026-04-01T01:26:50Z
+pilot11,56b6f7618ca1fdee,2026-04-01T08:14:41Z,2026-04-01T10:19:41Z,complete,missing,not_collected,complete,2026-04-01T10:19:41Z
+pilot11,a9fe7e3685145df1,2026-04-01T18:55:15Z,2026-04-01T21:00:15Z,complete,available,not_collected,complete,2026-04-01T21:00:15Z
+pilot11,487245f2197c4ef2,2026-04-02T04:07:54Z,2026-04-02T06:12:54Z,unavailable,available,not_collected,complete,2026-04-02T06:12:54Z
+pilot11,0b0a06b5b85a19bc,2026-04-02T15:41:36Z,2026-04-02T17:46:36Z,complete,available,complete,complete,2026-04-02T17:46:36Z
+pilot11,734a3303c210a816,2026-04-03T00:49:27Z,2026-04-03T02:54:27Z,complete,available,complete,complete,2026-04-03T02:54:27Z
+pilot11,52d0e5ea3097b7c3,2026-04-03T11:43:56Z,2026-04-03T13:48:56Z,complete,available,not_collected,complete,2026-04-03T13:48:56Z
+pilot11,f9bedf6db3d01863,2026-04-03T20:07:59Z,2026-04-03T22:12:59Z,complete,available,not_collected,complete,2026-04-03T22:12:59Z
+pilot11,776dc5ece23b74c9,2026-04-04T05:47:23Z,2026-04-04T07:52:23Z,complete,available,complete,complete,2026-04-04T07:52:23Z
+pilot11,0d2adc4e7c4cfb56,2026-04-04T16:35:26Z,2026-04-04T18:40:26Z,partial,missing,not_collected,partial,2026-04-04T18:40:26Z
+pilot11,0558b6635a6d9c2e,2026-04-05T01:40:50Z,2026-04-05T03:45:50Z,complete,missing,not_collected,complete,2026-04-05T03:45:50Z
